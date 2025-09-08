@@ -4,3 +4,8 @@
 __pycache__
 *.swp
 .duct/
+deno.json
+deno.lock
+node_modules
+package-lock.json
+package.json

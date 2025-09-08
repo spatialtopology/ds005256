@@ -3,3 +3,9 @@ logs
 sourcedata
 code
 bids-validator-config.json
+# those below are also ignored in .gitignore
+node_modules
+package.json
+package-lock.json
+deno.json
+deno.lock
