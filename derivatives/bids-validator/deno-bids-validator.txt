@@ -1,13 +1,13 @@
 	[33m[WARNING] HED_WARNING The validation on this HED string returned a warning.[39m
 		[33mTAG_EXTENDED[39m
-		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated] in "(Data-source-type/Participant-generated, Data-value/Quantitative-value/Item-interval/#)".  (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended.)
-		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation] in "(Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation)".  (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended.)
+		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated] in "(Data-source-type/Participant-generated, Data-value/Quantitative-value/Item-interval/#)". Sidecar key: "rating_value". File path: "/task-social_events.json". (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended.)
+		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation] in "(Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation)". Sidecar key: "rating_glmslabel". File path: "/task-social_events.json". (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended.)
 
 		110435 more files with the same issue
 
 		[33mSIDECAR_KEY_MISSING[39m
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - WARNING: [SIDECAR_KEY_MISSING] Values "[Very-Strong]" appear in column "rating_glmslabel" of file "", but were not defined in any associated sidecar.  (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing.)
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - WARNING: [SIDECAR_KEY_MISSING] Values "[Very-Strong]" appear in column "rating_glmslabel_fillna" of file "", but were not defined in any associated sidecar.  (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing.)
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - WARNING: [SIDECAR_KEY_MISSING] Values "[Very-Strong]" appear for sidecar key "rating_glmslabel" of file "", but were not defined in any associated sidecar. Sidecar key: "rating_glmslabel". (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing.)
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - WARNING: [SIDECAR_KEY_MISSING] Values "[Very-Strong]" appear for sidecar key "rating_glmslabel_fillna" of file "", but were not defined in any associated sidecar. Sidecar key: "rating_glmslabel_fillna". (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing.)
 
 		3122 more files with the same issue
 
@@ -443,18 +443,42 @@ This design is suspiciously long.
 
 		1805 more files with the same issue
 
+		[31mrating_glmslabel[39m
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - 'Very-Strong'
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-02_events.tsv - 'No-sensation'
+
+		1493 more files with the same issue
+
+		[31mrating_glmslabel_fillna[39m
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - 'Very-Strong'
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-02_events.tsv - 'No-sensation'
+
+		1576 more files with the same issue
+
 		[31mduration[39m
 		/sub-0132/ses-02/func/sub-0132_ses-02_task-narratives_acq-mb8_run-03_events.tsv - '-0.024'
 		/sub-0132/ses-02/func/sub-0132_ses-02_task-narratives_acq-mb8_run-04_events.tsv - '-0.029'
 
 		200 more files with the same issue
 
+		[31mevent_type[39m
+		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - 'how_hand'
+		/sub-0001/ses-04/func/sub-0001_ses-04_task-fractional_acq-mb8_run-02_events.tsv - 'how_hand'
+
+		46 more files with the same issue
+
+		[31mvalue[39m
+		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-02_events.tsv - 'falsebelief'
+		/sub-0001/ses-04/func/sub-0001_ses-04_task-fractional_acq-mb8_run-01_events.tsv - 'falsebelief'
+
+		49 more files with the same issue
+
 [36m	Please visit https://neurostars.org/search?q=TSV_VALUE_INCORRECT_TYPE for existing conversations about this issue.[39m
 
 	[31m[ERROR] HED_ERROR The validation on this HED string returned an error.[39m
 		[31mVALUE_INVALID[39m
-		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - ERROR: [VALUE_INVALID] Invalid placeholder value for tag "Organizational-property/Control-variable/reaching?". TSV line: "2". (For more information on this HED error, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid.)
-		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - ERROR: [VALUE_INVALID] Invalid placeholder value for tag "Organizational-property/Control-variable/reaching?". TSV line: "3". (For more information on this HED error, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid.)
+		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - ERROR: [VALUE_INVALID] Invalid placeholder value for tag "Organizational-property/Control-variable/reaching?". Tag "Control-variable" has value classes [nameClass] but has value "reaching?" is not in any of them. TSV line: "2". (For more information on this HED error, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid.)
+		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - ERROR: [VALUE_INVALID] Invalid placeholder value for tag "Organizational-property/Control-variable/reaching?". Tag "Control-variable" has value classes [nameClass] but has value "reaching?" is not in any of them. TSV line: "3". (For more information on this HED error, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid.)
 
 		13822 more files with the same issue
 
