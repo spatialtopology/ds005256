@@ -25,18 +25,18 @@
     },
     "trial_type": {
         "LongName": "Type of epochs with each trial",
-        "Description": "There are four epochs in each trial: cue, expectrating, stim, outcomerating",
+        "Description": "There are four epochs in each trial: cue, expect_rating, stimulus, outcome_rating",
         "Levels": {
             "cue": "Participants passively viewed a presentation of a high or low social cue, consisting of data points that participants believed indicated other people's ratings for that stimulus presented for 1 second on screen",
-            "expectrating": "Participants provided ratings of their expectations on the upcoming stimulus intensity on a gLMS scale for a total duration of 4 seconds overlaid with the cue image",
+            "expect_rating": "Participants provided ratings of their expectations on the upcoming stimulus intensity on a gLMS scale for a total duration of 4 seconds overlaid with the cue image",
             "stimulus": "Participants passively received/viewed experimentally delivered stimuli for each of the mental rotation, vicarious pain, and somatic pain tasks for 5 seconds each",
-            "outcomerating": "Participants provided ratings on their subjective experience of cognitive effort, vicarious pain, or somatic pain for 4 seconds"
+            "outcome_rating": "Participants provided ratings on their subjective experience of cognitive effort, vicarious pain, or somatic pain for 4 seconds"
         },
         "HED": {
             "cue": "(Visual-presentation, Task-stimulus-role/Cue)",
-            "expectrating": "Action/Think/Encode",
+            "expect_rating": "Action/Think/Encode",
             "stimulus": "Action/Perceive",
-            "outcomerating": "Action/Think/Encode"
+            "outcome_rating": "Action/Think/Encode"
         }
     },
     "trial_index": {
