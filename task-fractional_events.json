@@ -45,10 +45,10 @@
       "target_response": "The stimulus that participants are instructed to respond to, following the presentation of a cue. Participants are prompted to respond left or right as to where the target location is.",
       "stimulus": "A text-based story is presented on screen",
       "response": "A question related to text-based story is presented; Participants are prompted to respond True or False to presented question",
-      "howhand": "Question related to explicit physical attributes of hand related actions, e.g. Is this person reaching?",
-      "whyhand": "Questions related to inferring the implicit mental states focusing on hand related actions, e.g. Is the person helping someone?",
-      "whyface": "Questions related to inferring the implicit mental states, focusing on face related observations, e.g. Is the person proud of themselves",
-      "howface": "Question related to explicit physical attributes of face observations",
+      "how_hand": "Question related to explicit physical attributes of hand related actions, e.g. Is this person reaching?",
+      "why_hand": "Questions related to inferring the implicit mental states focusing on hand related actions, e.g. Is the person helping someone?",
+      "why_face": "Questions related to inferring the implicit mental states, focusing on face related observations, e.g. Is the person proud of themselves",
+      "how_face": "Question related to explicit physical attributes of face observations",
       "block_question_presentation": "Prior to eight blocks of trials, the question of interest is presented on screen. For example, 'Is the person admiring someone?' or 'Is the person lifting something?'"
     },
     "HED": {
@@ -61,10 +61,10 @@
       "target_response": "(Task-stimulus-role/Target, Task-event-role/Participant-response)",
       "stimulus": "Sensory-event, Experimental-stimulus, Visual-presentation, Item/Language-item/Textblock",
       "response": "(Participant-response, Action/Think/Judge)",
-      "howhand": "(Condition-variable/howhand, Action/Think/Judge)",
-      "whyhand": "(Condition-variable/whyhand, Action/Think/Judge)",
-      "whyface": "(Condition-variable/whyface, Action/Think/Judge)",
-      "howface": "(Condition-variable/howface, Action/Think/Judge)",
+      "how_hand": "(Condition-variable/how_hand, Action/Think/Judge)",
+      "why_hand": "(Condition-variable/why_hand, Action/Think/Judge)",
+      "why_face": "(Condition-variable/why_face, Action/Think/Judge)",
+      "how_face": "(Condition-variable/how_face, Action/Think/Judge)",
       "block_question_presentation": "(Task-stimulus-role/Cue, Action/Perform/Read)"
     }
   },
