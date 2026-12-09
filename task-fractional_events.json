@@ -6,7 +6,7 @@
   },
   "duration": {
     "LongName": "The period of time during which an event occurs. Refers to Image duration or response time after stimulus depending on event_type",
-    "Description": "a. For falsebelief and falsephoto trial types, duration refers to the image presentations of falsebelief and falsephoto stories. b. For rating_falsebelief and rating_falsephoto, duration refers to the response time to answer true false questions, followed by falsebelief or flasephoto stimulu",
+    "Description": "a. For task-tomsaxe event_type 'stimulus', duration refers to the presentation of false_belief and false_photo stories. b. For task-tomsaxe event_type 'response', duration refers to the response time to answer the true/false question which followed the false_belief or false_photo story.",
     "Units": "s",
     "HED": "(Duration/#, (Label/Entire-event-time))"
   },
@@ -106,21 +106,25 @@
     }
   },
   "value": {
-    "LongName": "For task-memory, the levels of study items and test items",
+    "LongName": "For task-memory, the levels of study items and test items; for task-tomsaxe, the type of the story",
     "Description": "",
     "Levels": {
       "study_dummy": "Presentation of items to study - the first and the last three items are discarded due to primary/recency effects, indicated as dummy.",
       "study": "Presentation of items to study",
       "test_old": "Test phase items: items that were presented during study phase",
       "test_new": "Test phase items: items that were not presented during study phase; new items presented to participant during test phase",
-      "math": "Simple math problems presented during math phase"
+      "math": "Simple math problems presented during math phase",
+      "false_belief": "task-tomsaxe: a story about a false belief held by a character (requires theory of mind reasoning)",
+      "false_photo": "task-tomsaxe: a story about an outdated physical representation (e.g., a photograph or map), serving as a non-social control"
     },
     "HED": {
       "study_dummy": "Action/Perform/Read",
       "study": "(Action/Think/Encode, Action/Think/Memorize)",
       "test_old": "(Action/Think/Recall, Condition-variable/old)",
       "test_new": "(Action/Think/Recall, Condition-variable/new)",
-      "math": "Action/Think/Count"
+      "math": "Action/Think/Count",
+      "false_belief": "(Condition-variable/false_belief, Action/Think/Judge)",
+      "false_photo": "(Condition-variable/false_photo, Action/Think/Judge)"
     }
   },
   "reaction_time": {
