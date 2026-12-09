@@ -1,231 +1,264 @@
-	[33m[WARNING] HED_WARNING The validation on this HED string returned a warning.[39m
-		[33mTAG_EXTENDED[39m
-		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated] in "(Data-source-type/Participant-generated, Data-value/Quantitative-value/Item-interval/#)". Sidecar key: "rating_value". File path: "/task-social_events.json". (For more information on this HED warning, see [34mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended[39m ([90mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended[39m).)
-		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation] in "(Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation)". Sidecar key: "rating_glmslabel". File path: "/task-social_events.json". (For more information on this HED warning, see [34mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended[39m ([90mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended[39m).)
-
-		110435 more files with the same issue
-
-		[33mSIDECAR_KEY_MISSING[39m
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - WARNING: [SIDECAR_KEY_MISSING] Values "[Very-Strong]" appear for sidecar key "rating_glmslabel" of file "", but were not defined in any associated sidecar. Sidecar key: "rating_glmslabel". (For more information on this HED warning, see [34mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing[39m ([90mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing[39m).)
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - WARNING: [SIDECAR_KEY_MISSING] Values "[Very-Strong]" appear for sidecar key "rating_glmslabel_fillna" of file "", but were not defined in any associated sidecar. Sidecar key: "rating_glmslabel_fillna". (For more information on this HED warning, see [34mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing[39m ([90mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#sidecar-key-missing[39m).)
-
-		3122 more files with the same issue
-
-[36m	Please visit https://neurostars.org/search?q=HED_WARNING for existing conversations about this issue.[39m
-
-	[33m[WARNING] JSON_KEY_RECOMMENDED A JSON file is missing a key listed as recommended.[39m
-		[33mSourceDatasets[39m
+	[WARNING] JSON_KEY_RECOMMENDED A JSON file is missing a key listed as recommended.
+		SourceDatasets
 		/dataset_description.json - Field description: Used to specify the locations and relevant attributes of all source datasets (BIDS or not).
-Valid keys in each object include [36m"URL"[39m, [36m"DOI"[39m (see
-[34mURI[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/common-principles.md#uniform-resource-indicator[39m)), and
-[36m"Version"[39m with
-[34mstring[39m ([90mhttps://www.w3schools.com/js/js_json_datatypes.asp[39m)
+Valid keys in each object include `"URL"`, `"DOI"` (see
+[URI](https://bids-specification.readthedocs.io/en/stable/common-principles.md#uniform-resource-indicator)), and
+`"Version"` with
+[string](https://www.w3schools.com/js/js_json_datatypes.asp)
 values.
 
-[36m	Please visit https://neurostars.org/search?q=JSON_KEY_RECOMMENDED for existing conversations about this issue.[39m
 
-	[33m[WARNING] SIDECAR_KEY_RECOMMENDED A data file's JSON sidecar is missing a key listed as recommended.[39m
-		[33mMatrixCoilMode[39m
+	Please visit https://neurostars.org/search?q=JSON_KEY_RECOMMENDED for existing conversations about this issue.
+
+	[WARNING] HED_WARNING The validation on this HED string returned a warning.
+		TAG_EXTENDED
+		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated] in "(Data-source-type/Participant-generated, Data-value/Quantitative-value/Item-interval/#)". Sidecar key: "rating_value". File path: "/task-social_events.json". (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended.)
+		/task-social_events.json - WARNING: [TAG_EXTENDED] Tag extensions found for [Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation] in "(Data-source-type/Participant-generated, Categorical-judgment-value/No-sensation)". Sidecar key: "rating_glmslabel". File path: "/task-social_events.json". (For more information on this HED warning, see https://hed-specification.readthedocs.io/en/latest/Appendix_B.html#tag-extended.)
+
+		111468 more files with the same issue
+
+	Please visit https://neurostars.org/search?q=HED_WARNING for existing conversations about this issue.
+
+	[WARNING] SIDECAR_KEY_RECOMMENDED A data file's JSON sidecar is missing a key listed as recommended.
+		MatrixCoilMode
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_T1w.nii.gz - Field description: (If used)
 A method for reducing the number of independent channels by combining in
 analog the signals from multiple coil elements.
 There are typically different default modes when using un-accelerated or
-accelerated (for example, [36m"GRAPPA"[39m, [36m"SENSE"[39m) imaging.
+accelerated (for example, `"GRAPPA"`, `"SENSE"`) imaging.
+
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: (If used)
 A method for reducing the number of independent channels by combining in
 analog the signals from multiple coil elements.
 There are typically different default modes when using un-accelerated or
-accelerated (for example, [36m"GRAPPA"[39m, [36m"SENSE"[39m) imaging.
+accelerated (for example, `"GRAPPA"`, `"SENSE"`) imaging.
+
 
 		10589 more files with the same issue
 
-		[33mCoilCombinationMethod[39m
+		CoilCombinationMethod
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_T1w.nii.gz - Field description: Almost all fMRI studies using phased-array coils use root-sum-of-squares
 (rSOS) combination, but other methods exist.
 The image reconstruction is changed by the coil combination method
 (as for the matrix coil mode above),
 so anything non-standard should be reported.
+
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Almost all fMRI studies using phased-array coils use root-sum-of-squares
 (rSOS) combination, but other methods exist.
 The image reconstruction is changed by the coil combination method
 (as for the matrix coil mode above),
 so anything non-standard should be reported.
 
+
 		10589 more files with the same issue
 
-		[33mPulseSequenceType[39m
+		PulseSequenceType
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_T1w.nii.gz - Field description: A general description of the pulse sequence used for the scan.
+
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: A general description of the pulse sequence used for the scan.
 
+
 		10589 more files with the same issue
 
-		[33mNonlinearGradientCorrection[39m
+		NonlinearGradientCorrection
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_T1w.nii.gz - Field description: Boolean stating if the image saved has been corrected for gradient
 nonlinearities by the scanner sequence.
+
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Boolean stating if the image saved has been corrected for gradient
 nonlinearities by the scanner sequence.
 
+
 		10589 more files with the same issue
 
-		[33mPartialFourierDirection[39m
+		PartialFourierDirection
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_T1w.nii.gz - Field description: The direction where only partial Fourier information was collected.
-Corresponds to [34mDICOM Tag 0018, 9036[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,9036)[39m)
-[36mPartial Fourier Direction[39m.
+Corresponds to [DICOM Tag 0018, 9036](http://www.dicomlookup.com/dicomtags/(0018,9036))
+`Partial Fourier Direction`.
+
 		/sub-0132/ses-01/dwi/sub-0132_ses-01_acq-96dirX6b0Xmb_dwi.nii.gz - Field description: The direction where only partial Fourier information was collected.
-Corresponds to [34mDICOM Tag 0018, 9036[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,9036)[39m)
-[36mPartial Fourier Direction[39m.
+Corresponds to [DICOM Tag 0018, 9036](http://www.dicomlookup.com/dicomtags/(0018,9036))
+`Partial Fourier Direction`.
+
 
 		10472 more files with the same issue
 
-		[33mManufacturer[39m
+		Manufacturer
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer of the equipment that produced the measurements.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer of the equipment that produced the measurements.
 
+
 		115 more files with the same issue
 
-		[33mManufacturersModelName[39m
+		ManufacturersModelName
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer's model name of the equipment that produced the measurements.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer's model name of the equipment that produced the measurements.
 
+
 		115 more files with the same issue
 
-		[33mDeviceSerialNumber[39m
+		DeviceSerialNumber
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The serial number of the equipment that produced the measurements.
 A pseudonym can also be used to prevent the equipment from being
 identifiable, so long as each pseudonym is unique within the dataset.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The serial number of the equipment that produced the measurements.
 A pseudonym can also be used to prevent the equipment from being
 identifiable, so long as each pseudonym is unique within the dataset.
 
+
 		115 more files with the same issue
 
-		[33mStationName[39m
+		StationName
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Institution defined name of the machine that produced the measurements.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Institution defined name of the machine that produced the measurements.
 
+
 		115 more files with the same issue
 
-		[33mSoftwareVersions[39m
+		SoftwareVersions
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer's designation of software version of the equipment that produced
 the measurements.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer's designation of software version of the equipment that produced
 the measurements.
 
+
 		115 more files with the same issue
 
-		[33mMagneticFieldStrength[39m
+		MagneticFieldStrength
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Nominal field strength of MR magnet in Tesla.
-Corresponds to [34mDICOM Tag 0018, 0087[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0087)[39m)
-[36mMagnetic Field Strength[39m.
+Corresponds to [DICOM Tag 0018, 0087](http://www.dicomlookup.com/dicomtags/(0018,0087))
+`Magnetic Field Strength`.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Nominal field strength of MR magnet in Tesla.
-Corresponds to [34mDICOM Tag 0018, 0087[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0087)[39m)
-[36mMagnetic Field Strength[39m.
+Corresponds to [DICOM Tag 0018, 0087](http://www.dicomlookup.com/dicomtags/(0018,0087))
+`Magnetic Field Strength`.
+
 
 		115 more files with the same issue
 
-		[33mReceiveCoilName[39m
+		ReceiveCoilName
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Information describing the receiver coil.
-Corresponds to [34mDICOM Tag 0018, 1250[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,1250)[39m)
-[36mReceive Coil Name[39m,
+Corresponds to [DICOM Tag 0018, 1250](http://www.dicomlookup.com/dicomtags/(0018,1250))
+`Receive Coil Name`,
 although not all vendors populate that DICOM Tag,
 in which case this field can be derived from an appropriate
 private DICOM field.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Information describing the receiver coil.
-Corresponds to [34mDICOM Tag 0018, 1250[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,1250)[39m)
-[36mReceive Coil Name[39m,
+Corresponds to [DICOM Tag 0018, 1250](http://www.dicomlookup.com/dicomtags/(0018,1250))
+`Receive Coil Name`,
 although not all vendors populate that DICOM Tag,
 in which case this field can be derived from an appropriate
 private DICOM field.
+
 
 		115 more files with the same issue
 
-		[33mReceiveCoilActiveElements[39m
+		ReceiveCoilActiveElements
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Information describing the active/selected elements of the receiver coil.
 This does not correspond to a tag in the DICOM ontology.
 The vendor-defined terminology for active coil elements can go in this field.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Information describing the active/selected elements of the receiver coil.
 This does not correspond to a tag in the DICOM ontology.
 The vendor-defined terminology for active coil elements can go in this field.
 
+
 		115 more files with the same issue
 
-		[33mScanningSequence[39m
+		ScanningSequence
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Description of the type of data acquired.
-Corresponds to [34mDICOM Tag 0018, 0020[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0020)[39m)
-[36mScanning Sequence[39m.
+Corresponds to [DICOM Tag 0018, 0020](http://www.dicomlookup.com/dicomtags/(0018,0020))
+`Scanning Sequence`.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Description of the type of data acquired.
-Corresponds to [34mDICOM Tag 0018, 0020[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0020)[39m)
-[36mScanning Sequence[39m.
+Corresponds to [DICOM Tag 0018, 0020](http://www.dicomlookup.com/dicomtags/(0018,0020))
+`Scanning Sequence`.
+
 
 		115 more files with the same issue
 
-		[33mSequenceVariant[39m
+		SequenceVariant
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Variant of the ScanningSequence.
-Corresponds to [34mDICOM Tag 0018, 0021[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0021)[39m)
-[36mSequence Variant[39m.
+Corresponds to [DICOM Tag 0018, 0021](http://www.dicomlookup.com/dicomtags/(0018,0021))
+`Sequence Variant`.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Variant of the ScanningSequence.
-Corresponds to [34mDICOM Tag 0018, 0021[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0021)[39m)
-[36mSequence Variant[39m.
+Corresponds to [DICOM Tag 0018, 0021](http://www.dicomlookup.com/dicomtags/(0018,0021))
+`Sequence Variant`.
+
 
 		115 more files with the same issue
 
-		[33mSequenceName[39m
+		SequenceName
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer's designation of the sequence name.
-Corresponds to [34mDICOM Tag 0018, 0024[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0024)[39m)
-[36mSequence Name[39m.
+Corresponds to [DICOM Tag 0018, 0024](http://www.dicomlookup.com/dicomtags/(0018,0024))
+`Sequence Name`.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Manufacturer's designation of the sequence name.
-Corresponds to [34mDICOM Tag 0018, 0024[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0024)[39m)
-[36mSequence Name[39m.
+Corresponds to [DICOM Tag 0018, 0024](http://www.dicomlookup.com/dicomtags/(0018,0024))
+`Sequence Name`.
+
 
 		115 more files with the same issue
 
-		[33mPulseSequenceDetails[39m
+		PulseSequenceDetails
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Information beyond pulse sequence type that identifies the specific pulse
 sequence used (for example,
-[36m"Standard Siemens Sequence distributed with the VB17 software"[39m,
-[36m"Siemens WIP ### version #.##,"[39m or
-[36m"Sequence written by X using a version compiled on MM/DD/YYYY"[39m).
+`"Standard Siemens Sequence distributed with the VB17 software"`,
+`"Siemens WIP ### version #.##,"` or
+`"Sequence written by X using a version compiled on MM/DD/YYYY"`).
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Information beyond pulse sequence type that identifies the specific pulse
 sequence used (for example,
-[36m"Standard Siemens Sequence distributed with the VB17 software"[39m,
-[36m"Siemens WIP ### version #.##,"[39m or
-[36m"Sequence written by X using a version compiled on MM/DD/YYYY"[39m).
+`"Standard Siemens Sequence distributed with the VB17 software"`,
+`"Siemens WIP ### version #.##,"` or
+`"Sequence written by X using a version compiled on MM/DD/YYYY"`).
+
 
 		115 more files with the same issue
 
-		[33mMRAcquisitionType[39m
+		MRAcquisitionType
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Type of sequence readout.
-Corresponds to [34mDICOM Tag 0018, 0023[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0023)[39m)
-[36mMR Acquisition Type[39m.
+Corresponds to [DICOM Tag 0018, 0023](http://www.dicomlookup.com/dicomtags/(0018,0023))
+`MR Acquisition Type`.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Type of sequence readout.
-Corresponds to [34mDICOM Tag 0018, 0023[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0023)[39m)
-[36mMR Acquisition Type[39m.
+Corresponds to [DICOM Tag 0018, 0023](http://www.dicomlookup.com/dicomtags/(0018,0023))
+`MR Acquisition Type`.
+
 
 		115 more files with the same issue
 
-		[33mEchoTime[39m
+		EchoTime
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The echo time (TE) for the acquisition, specified in seconds.
-Corresponds to [34mDICOM Tag 0018, 0081[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0081)[39m)
-[36mEcho Time[39m
+Corresponds to [DICOM Tag 0018, 0081](http://www.dicomlookup.com/dicomtags/(0018,0081))
+`Echo Time`
 (please note that the DICOM term is in milliseconds not seconds).
 The data type number may apply to files from any MRI modality concerned with
 a single value for this field, or to the files in a
-[34mfile collection[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md[39m)
+[file collection](https://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md)
 where the value of this field is iterated using the
-[34m`echo` entity[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/entities.md#echo[39m).
+[`echo` entity](https://bids-specification.readthedocs.io/en/stable/appendices/entities.md#echo).
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The echo time (TE) for the acquisition, specified in seconds.
-Corresponds to [34mDICOM Tag 0018, 0081[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,0081)[39m)
-[36mEcho Time[39m
+Corresponds to [DICOM Tag 0018, 0081](http://www.dicomlookup.com/dicomtags/(0018,0081))
+`Echo Time`
 (please note that the DICOM term is in milliseconds not seconds).
 The data type number may apply to files from any MRI modality concerned with
 a single value for this field, or to the files in a
-[34mfile collection[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md[39m)
+[file collection](https://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md)
 where the value of this field is iterated using the
-[34m`echo` entity[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/entities.md#echo[39m).
+[`echo` entity](https://bids-specification.readthedocs.io/en/stable/appendices/entities.md#echo).
+
 
 		115 more files with the same issue
 
-		[33mDwellTime[39m
+		DwellTime
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Actual dwell time (in seconds) of the receiver per point in the readout
 direction, including any oversampling.
 For Siemens, this corresponds to DICOM field 0019, 1018 (in ns).
@@ -233,9 +266,10 @@ This value is necessary for the optional readout distortion correction of
 anatomicals in the HCP Pipelines.
 It also usefully provides a handle on the readout bandwidth,
 which isn't captured in the other metadata tags.
-Not to be confused with [36m"EffectiveEchoSpacing"[39m, and the frequent mislabeling
+Not to be confused with `"EffectiveEchoSpacing"`, and the frequent mislabeling
 of echo spacing (which is spacing in the phase encoding direction) as
 "dwell time" (which is spacing in the readout direction).
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Actual dwell time (in seconds) of the receiver per point in the readout
 direction, including any oversampling.
 For Siemens, this corresponds to DICOM field 0019, 1018 (in ns).
@@ -243,205 +277,188 @@ This value is necessary for the optional readout distortion correction of
 anatomicals in the HCP Pipelines.
 It also usefully provides a handle on the readout bandwidth,
 which isn't captured in the other metadata tags.
-Not to be confused with [36m"EffectiveEchoSpacing"[39m, and the frequent mislabeling
+Not to be confused with `"EffectiveEchoSpacing"`, and the frequent mislabeling
 of echo spacing (which is spacing in the phase encoding direction) as
 "dwell time" (which is spacing in the readout direction).
 
+
 		115 more files with the same issue
 
-		[33mFlipAngle[39m
+		FlipAngle
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Flip angle (FA) for the acquisition, specified in degrees.
-Corresponds to: [34mDICOM Tag 0018, 1314[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,1314)[39m)
-[36mFlip Angle[39m.
+Corresponds to: [DICOM Tag 0018, 1314](http://www.dicomlookup.com/dicomtags/(0018,1314))
+`Flip Angle`.
 The data type number may apply to files from any MRI modality concerned with
 a single value for this field, or to the files in a
-[34mfile collection[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md[39m)
+[file collection](https://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md)
 where the value of this field is iterated using the
-[34m`flip` entity[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/entities.md#flip[39m).
+[`flip` entity](https://bids-specification.readthedocs.io/en/stable/appendices/entities.md#flip).
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: Flip angle (FA) for the acquisition, specified in degrees.
-Corresponds to: [34mDICOM Tag 0018, 1314[39m ([90mhttp://www.dicomlookup.com/dicomtags/(0018,1314)[39m)
-[36mFlip Angle[39m.
+Corresponds to: [DICOM Tag 0018, 1314](http://www.dicomlookup.com/dicomtags/(0018,1314))
+`Flip Angle`.
 The data type number may apply to files from any MRI modality concerned with
 a single value for this field, or to the files in a
-[34mfile collection[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md[39m)
+[file collection](https://bids-specification.readthedocs.io/en/stable/appendices/file-collections.md)
 where the value of this field is iterated using the
-[34m`flip` entity[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/appendices/entities.md#flip[39m).
+[`flip` entity](https://bids-specification.readthedocs.io/en/stable/appendices/entities.md#flip).
+
 
 		115 more files with the same issue
 
-		[33mInstitutionName[39m
+		InstitutionName
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The name of the institution in charge of the equipment that produced the
 measurements.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The name of the institution in charge of the equipment that produced the
 measurements.
 
+
 		115 more files with the same issue
 
-		[33mInstitutionAddress[39m
+		InstitutionAddress
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The address of the institution in charge of the equipment that produced the
 measurements.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The address of the institution in charge of the equipment that produced the
 measurements.
 
+
 		115 more files with the same issue
 
-		[33mInstitutionalDepartmentName[39m
+		InstitutionalDepartmentName
 		/sub-0132/ses-01/anat/sub-0132_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The department in the institution in charge of the equipment that produced
 the measurements.
+
 		/sub-0001/ses-01/anat/sub-0001_ses-01_acq-MPRAGEXp3X08mm_mod-T1w_defacemask.nii.gz - Field description: The department in the institution in charge of the equipment that produced
 the measurements.
 
+
 		115 more files with the same issue
 
-		[33mInstructions[39m
+		Instructions
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-01_bold.nii.gz - Field description: Text of the instructions given to participants before the recording.
+
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-02_bold.nii.gz - Field description: Text of the instructions given to participants before the recording.
 
+
 		4176 more files with the same issue
 
-		[33mTaskDescription[39m
+		TaskDescription
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-01_bold.nii.gz - Field description: Longer description of the task.
+
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-02_bold.nii.gz - Field description: Longer description of the task.
 
-		4176 more files with the same issue
-
-		[33mCogPOID[39m
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-01_bold.nii.gz - Field description: [34mURI[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/common-principles.md#uniform-resource-indicator[39m)
-of the corresponding [34mCogPO[39m ([90mhttp://www.cogpo.org/[39m) term.
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-02_bold.nii.gz - Field description: [34mURI[39m ([90mhttps://bids-specification.readthedocs.io/en/stable/common-principles.md#uniform-resource-indicator[39m)
-of the corresponding [34mCogPO[39m ([90mhttp://www.cogpo.org/[39m) term.
 
 		4176 more files with the same issue
 
-		[33mStimulusPresentation[39m
+		CogPOID
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-01_bold.nii.gz - Field description: [URI](https://bids-specification.readthedocs.io/en/stable/common-principles.md#uniform-resource-indicator)
+of the corresponding [CogPO](http://www.cogpo.org/) term.
+
+		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-02_bold.nii.gz - Field description: [URI](https://bids-specification.readthedocs.io/en/stable/common-principles.md#uniform-resource-indicator)
+of the corresponding [CogPO](http://www.cogpo.org/) term.
+
+
+		4176 more files with the same issue
+
+		StimulusPresentation
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-01_events.tsv - Field description: Object containing key-value pairs related to the software used to present
 the stimuli during the experiment.
+
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-02_events.tsv - Field description: Object containing key-value pairs related to the software used to present
 the stimuli during the experiment.
 
+
 		4219 more files with the same issue
 
-[36m	Please visit https://neurostars.org/search?q=SIDECAR_KEY_RECOMMENDED for existing conversations about this issue.[39m
+	Please visit https://neurostars.org/search?q=SIDECAR_KEY_RECOMMENDED for existing conversations about this issue.
 
-	[33m[WARNING] SIDECAR_FIELD_OVERRIDE Sidecar files should not override values assigned at a higher level.[39m
-		[33mdcmmeta_reorient_transform[39m
+	[WARNING] SIDECAR_FIELD_OVERRIDE Sidecar files should not override values assigned at a higher level.
+		dcmmeta_reorient_transform
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-01_bold.json - Sidecar key defined in /task-alignvideo_acq-mb8_bold.json overrides previous value (0,-1,0,81,1,0,0,0,0,0,1,0,0,0,0,1) from /sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-01_bold.json
 		/sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-03_bold.json - Sidecar key defined in /task-alignvideo_acq-mb8_bold.json overrides previous value (0,-1,0,81,1,0,0,0,0,0,1,0,0,0,0,1) from /sub-0132/ses-01/func/sub-0132_ses-01_task-alignvideo_acq-mb8_run-03_bold.json
 
 		4176 more files with the same issue
 
-		[33mImageType[39m
+		ImageType
 		/sub-0132/ses-02/func/sub-0132_ses-02_task-faces_acq-mb8_run-01_bold.json - Sidecar key defined in /task-faces_acq-mb8_bold.json overrides previous value (ORIGINAL,PRIMARY,M,MB,ND,NORM,MOSAIC) from /sub-0132/ses-02/func/sub-0132_ses-02_task-faces_acq-mb8_run-01_bold.json
 		/sub-0132/ses-02/func/sub-0132_ses-02_task-faces_acq-mb8_run-02_bold.json - Sidecar key defined in /task-faces_acq-mb8_bold.json overrides previous value (ORIGINAL,PRIMARY,M,MB,ND,NORM,MOSAIC) from /sub-0132/ses-02/func/sub-0132_ses-02_task-faces_acq-mb8_run-02_bold.json
 
 		1035 more files with the same issue
 
-[36m	Please visit https://neurostars.org/search?q=SIDECAR_FIELD_OVERRIDE for existing conversations about this issue.[39m
+	Please visit https://neurostars.org/search?q=SIDECAR_FIELD_OVERRIDE for existing conversations about this issue.
 
-	[33m[WARNING] TSV_COLUMN_TYPE_REDEFINED A column required in a TSV file has been redefined in a sidecar file. This redefinition is being ignored.[39m
-		[33mduration[39m
+	[WARNING] TSV_COLUMN_TYPE_REDEFINED A column required in a TSV file has been redefined in a sidecar file. This redefinition is being ignored.
+		duration
 		/task-social_events.json - Unit "(Duration/#, (Label/Entire-event-time))" must be "s"
 		/task-social_events.json - Unit "(Duration/#, (Label/Entire-event-time))" must be "s"
 
 		1811 more files with the same issue
 
-[36m	Please visit https://neurostars.org/search?q=TSV_COLUMN_TYPE_REDEFINED for existing conversations about this issue.[39m
+	Please visit https://neurostars.org/search?q=TSV_COLUMN_TYPE_REDEFINED for existing conversations about this issue.
 
-	[33m[WARNING] B0_FIELD_IDENTIFIER_RECOMMENDED File is missing B0FieldIdentifier metadata and IntendedFor metadata,
+	[WARNING] B0_FIELD_IDENTIFIER_RECOMMENDED File is missing B0FieldIdentifier metadata and IntendedFor metadata,
 so it will not be possible to use to perform susceptibility distortion correction.
 B0FieldIdentifier metadata permits the flexible selection of images
 for estimating B0 inhomogeneity fields, and B0FieldSource permits EPI
-images to indicate the identifier of the estimated field to use.[39m
-		[33mB0FieldIdentifier[39m
+images to indicate the identifier of the estimated field to use.
+
+		B0FieldIdentifier
 		/sub-0001/ses-04/fmap/sub-0001_ses-04_acq-mb8_dir-ap_run-01_epi.nii.gz - Field description: The presence of this key states that this particular 3D or 4D image MAY be
 used for fieldmap estimation purposes.
-Each [36m"B0FieldIdentifier"[39m MUST be a unique string within one participant's tree,
+Each `"B0FieldIdentifier"` MUST be a unique string within one participant's tree,
 shared only by the images meant to be used as inputs for the estimation of a
-particular instance of the [3mB<sub>0</sub> field[23m estimation.
+particular instance of the *B<sub>0</sub> field* estimation.
 It is RECOMMENDED to derive this identifier from DICOM Tags, for example,
-DICOM tag 0018, 1030 [36mProtocol Name[39m, or DICOM tag 0018, 0024 [36mSequence Name[39m
+DICOM tag 0018, 1030 `Protocol Name`, or DICOM tag 0018, 0024 `Sequence Name`
 when the former is not defined (for example, in GE devices.)
+
 		/sub-0001/ses-04/fmap/sub-0001_ses-04_acq-mb8_dir-pa_run-01_epi.nii.gz - Field description: The presence of this key states that this particular 3D or 4D image MAY be
 used for fieldmap estimation purposes.
-Each [36m"B0FieldIdentifier"[39m MUST be a unique string within one participant's tree,
+Each `"B0FieldIdentifier"` MUST be a unique string within one participant's tree,
 shared only by the images meant to be used as inputs for the estimation of a
-particular instance of the [3mB<sub>0</sub> field[23m estimation.
+particular instance of the *B<sub>0</sub> field* estimation.
 It is RECOMMENDED to derive this identifier from DICOM Tags, for example,
-DICOM tag 0018, 1030 [36mProtocol Name[39m, or DICOM tag 0018, 0024 [36mSequence Name[39m
+DICOM tag 0018, 1030 `Protocol Name`, or DICOM tag 0018, 0024 `Sequence Name`
 when the former is not defined (for example, in GE devices.)
+
 
 		8 more files with the same issue
 
-[36m	Please visit https://neurostars.org/search?q=B0_FIELD_IDENTIFIER_RECOMMENDED for existing conversations about this issue.[39m
+	Please visit https://neurostars.org/search?q=B0_FIELD_IDENTIFIER_RECOMMENDED for existing conversations about this issue.
 
-	[33m[WARNING] SUSPICIOUSLY_SHORT_EVENT_DESIGN The onset of the last event is less than half the total duration of the corresponding scan.
-This design is suspiciously short.[39m
+	[WARNING] SUSPICIOUSLY_SHORT_EVENT_DESIGN The onset of the last event is less than half the total duration of the corresponding scan.
+This design is suspiciously short.
+
 		/sub-0003/ses-01/func/sub-0003_ses-01_task-social_acq-mb8_run-01_bold.nii.gz
 		/sub-0003/ses-01/func/sub-0003_ses-01_task-social_acq-mb8_run-06_bold.nii.gz
 
 		15 more files with the same issue
 
-[36m	Please visit https://neurostars.org/search?q=SUSPICIOUSLY_SHORT_EVENT_DESIGN for existing conversations about this issue.[39m
+	Please visit https://neurostars.org/search?q=SUSPICIOUSLY_SHORT_EVENT_DESIGN for existing conversations about this issue.
 
-	[33m[WARNING] SUSPICIOUSLY_LONG_EVENT_DESIGN The onset of the last event is after the total duration of the corresponding scan.
-This design is suspiciously long.[39m
+	[WARNING] SUSPICIOUSLY_LONG_EVENT_DESIGN The onset of the last event is after the total duration of the corresponding scan.
+This design is suspiciously long.
+
 		/sub-0011/ses-02/func/sub-0011_ses-02_task-narratives_acq-mb8_run-02_bold.nii.gz
 		/sub-0013/ses-04/func/sub-0013_ses-04_task-fractional_acq-mb8_run-01_bold.nii.gz
 
 		7 more files with the same issue
 
-[36m	Please visit https://neurostars.org/search?q=SUSPICIOUSLY_LONG_EVENT_DESIGN for existing conversations about this issue.[39m
+	Please visit https://neurostars.org/search?q=SUSPICIOUSLY_LONG_EVENT_DESIGN for existing conversations about this issue.
 
-	[31m[ERROR] TSV_VALUE_INCORRECT_TYPE A value in a column did not match the acceptable type for that column headers specified format.[39m
-		[31mtrial_type[39m
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - 'stimulus'
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-02_events.tsv - 'stimulus'
-
-		1805 more files with the same issue
-
-		[31mrating_glmslabel[39m
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - 'Very-Strong'
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-02_events.tsv - 'No-sensation'
-
-		1493 more files with the same issue
-
-		[31mrating_glmslabel_fillna[39m
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-01_events.tsv - 'Very-Strong'
-		/sub-0132/ses-01/func/sub-0132_ses-01_task-social_acq-mb8_run-02_events.tsv - 'No-sensation'
-
-		1576 more files with the same issue
-
-		[31mduration[39m
+	[ERROR] TSV_VALUE_INCORRECT_TYPE A value in a column did not match the acceptable type for that column headers specified format.
+		duration
 		/sub-0132/ses-02/func/sub-0132_ses-02_task-narratives_acq-mb8_run-03_events.tsv - '-0.024'
 		/sub-0132/ses-02/func/sub-0132_ses-02_task-narratives_acq-mb8_run-04_events.tsv - '-0.029'
 
 		200 more files with the same issue
 
-		[31mevent_type[39m
-		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - 'how_hand'
-		/sub-0001/ses-04/func/sub-0001_ses-04_task-fractional_acq-mb8_run-02_events.tsv - 'how_hand'
-
-		46 more files with the same issue
-
-		[31mvalue[39m
-		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-02_events.tsv - 'falsebelief'
-		/sub-0001/ses-04/func/sub-0001_ses-04_task-fractional_acq-mb8_run-01_events.tsv - 'falsebelief'
-
-		49 more files with the same issue
-
-[36m	Please visit https://neurostars.org/search?q=TSV_VALUE_INCORRECT_TYPE for existing conversations about this issue.[39m
-
-	[31m[ERROR] HED_ERROR The validation on this HED string returned an error.[39m
-		[31mVALUE_INVALID[39m
-		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - ERROR: [VALUE_INVALID] Invalid placeholder value for tag "Organizational-property/Control-variable/reaching?". Tag "Control-variable" has value classes [nameClass] but its value "reaching?" is not in any of them. TSV line: "2". (For more information on this HED error, see [34mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid[39m ([90mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid[39m).)
-		/sub-0132/ses-04/func/sub-0132_ses-04_task-fractional_acq-mb8_run-01_events.tsv - ERROR: [VALUE_INVALID] Invalid placeholder value for tag "Organizational-property/Control-variable/reaching?". Tag "Control-variable" has value classes [nameClass] but its value "reaching?" is not in any of them. TSV line: "3". (For more information on this HED error, see [34mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid[39m ([90mhttps://hed-specification.readthedocs.io/en/latest/Appendix_B.html#value-invalid[39m).)
-
-		13822 more files with the same issue
-
-[36m	Please visit https://neurostars.org/search?q=HED_ERROR for existing conversations about this issue.[39m
+	Please visit https://neurostars.org/search?q=TSV_VALUE_INCORRECT_TYPE for existing conversations about this issue.
 
 
-          [35mSummary:[39m                           [35mAvailable Tasks:[39m        [35mAvailable Modalities:[39m
+          Summary:                           Available Tasks:        Available Modalities:
           26382 Files, 2.23 TB               alignvideo              MRI                  
           117 - Subjects 4 - Sessions        faces                                        
                                              fractional                                   
