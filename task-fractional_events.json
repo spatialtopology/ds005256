@@ -17,7 +17,7 @@
   },
   "question": {
     "LongName": "Type of question in task-tomspunt, task-tomsaxe",
-    "Description": "Question which was asked in each trial",
+    "Description": "Question which was asked in each block of trials, as a short code of the question without the trailing question mark (e.g., reaching for Is the person reaching?)",
     "HED": "Organizational-property/Control-variable/#"
   },
   "response_accuracy": {
