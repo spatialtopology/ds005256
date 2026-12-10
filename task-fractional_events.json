@@ -6,7 +6,7 @@
   },
   "duration": {
     "LongName": "The period of time during which an event occurs. Refers to Image duration or response time after stimulus depending on event_type",
-    "Description": "a. For falsebelief and falsephoto trial types, duration refers to the image presentations of falsebelief and falsephoto stories. b. For rating_falsebelief and rating_falsephoto, duration refers to the response time to answer true false questions, followed by falsebelief or flasephoto stimulu",
+    "Description": "a. For task-tomsaxe event_type 'stimulus', duration refers to the presentation of false_belief and false_photo stories. b. For task-tomsaxe event_type 'response', duration refers to the response time to answer the true/false question which followed the false_belief or false_photo story.",
     "Units": "s",
     "HED": "(Duration/#, (Label/Entire-event-time))"
   },
@@ -17,7 +17,7 @@
   },
   "question": {
     "LongName": "Type of question in task-tomspunt, task-tomsaxe",
-    "Description": "Question which was asked in each trial",
+    "Description": "Question which was asked in each block of trials, as a short code of the question without the trailing question mark (e.g., reaching for Is the person reaching?)",
     "HED": "Organizational-property/Control-variable/#"
   },
   "response_accuracy": {
@@ -45,10 +45,10 @@
       "target_response": "The stimulus that participants are instructed to respond to, following the presentation of a cue. Participants are prompted to respond left or right as to where the target location is.",
       "stimulus": "A text-based story is presented on screen",
       "response": "A question related to text-based story is presented; Participants are prompted to respond True or False to presented question",
-      "howhand": "Question related to explicit physical attributes of hand related actions, e.g. Is this person reaching?",
-      "whyhand": "Questions related to inferring the implicit mental states focusing on hand related actions, e.g. Is the person helping someone?",
-      "whyface": "Questions related to inferring the implicit mental states, focusing on face related observations, e.g. Is the person proud of themselves",
-      "howface": "Question related to explicit physical attributes of face observations",
+      "how_hand": "Question related to explicit physical attributes of hand related actions, e.g. Is this person reaching?",
+      "why_hand": "Questions related to inferring the implicit mental states focusing on hand related actions, e.g. Is the person helping someone?",
+      "why_face": "Questions related to inferring the implicit mental states, focusing on face related observations, e.g. Is the person proud of themselves",
+      "how_face": "Question related to explicit physical attributes of face observations",
       "block_question_presentation": "Prior to eight blocks of trials, the question of interest is presented on screen. For example, 'Is the person admiring someone?' or 'Is the person lifting something?'"
     },
     "HED": {
@@ -61,10 +61,10 @@
       "target_response": "(Task-stimulus-role/Target, Task-event-role/Participant-response)",
       "stimulus": "Sensory-event, Experimental-stimulus, Visual-presentation, Item/Language-item/Textblock",
       "response": "(Participant-response, Action/Think/Judge)",
-      "howhand": "(Condition-variable/howhand, Action/Think/Judge)",
-      "whyhand": "(Condition-variable/whyhand, Action/Think/Judge)",
-      "whyface": "(Condition-variable/whyface, Action/Think/Judge)",
-      "howface": "(Condition-variable/howface, Action/Think/Judge)",
+      "how_hand": "(Condition-variable/how_hand, Action/Think/Judge)",
+      "why_hand": "(Condition-variable/why_hand, Action/Think/Judge)",
+      "why_face": "(Condition-variable/why_face, Action/Think/Judge)",
+      "how_face": "(Condition-variable/how_face, Action/Think/Judge)",
       "block_question_presentation": "(Task-stimulus-role/Cue, Action/Perform/Read)"
     }
   },
@@ -106,21 +106,25 @@
     }
   },
   "value": {
-    "LongName": "For task-memory, the levels of study items and test items",
+    "LongName": "For task-memory, the levels of study items and test items; for task-tomsaxe, the type of the story",
     "Description": "",
     "Levels": {
       "study_dummy": "Presentation of items to study - the first and the last three items are discarded due to primary/recency effects, indicated as dummy.",
       "study": "Presentation of items to study",
       "test_old": "Test phase items: items that were presented during study phase",
       "test_new": "Test phase items: items that were not presented during study phase; new items presented to participant during test phase",
-      "math": "Simple math problems presented during math phase"
+      "math": "Simple math problems presented during math phase",
+      "false_belief": "task-tomsaxe: a story about a false belief held by a character (requires theory of mind reasoning)",
+      "false_photo": "task-tomsaxe: a story about an outdated physical representation (e.g., a photograph or map), serving as a non-social control"
     },
     "HED": {
       "study_dummy": "Action/Perform/Read",
       "study": "(Action/Think/Encode, Action/Think/Memorize)",
       "test_old": "(Action/Think/Recall, Condition-variable/old)",
       "test_new": "(Action/Think/Recall, Condition-variable/new)",
-      "math": "Action/Think/Count"
+      "math": "Action/Think/Count",
+      "false_belief": "(Condition-variable/false_belief, Action/Think/Judge)",
+      "false_photo": "(Condition-variable/false_photo, Action/Think/Judge)"
     }
   },
   "reaction_time": {
