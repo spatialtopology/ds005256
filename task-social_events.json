@@ -25,7 +25,7 @@
     },
     "trial_type": {
         "LongName": "Type of epochs with each trial",
-        "Description": "There are four epochs in each trial: cue, expectrating, stim, outcomerating",
+        "Description": "There are four epochs in each trial: cue, expectrating, stimulus, outcomerating",
         "Levels": {
             "cue": "Participants passively viewed a presentation of a high or low social cue, consisting of data points that participants believed indicated other people's ratings for that stimulus presented for 1 second on screen",
             "expectrating": "Participants provided ratings of their expectations on the upcoming stimulus intensity on a gLMS scale for a total duration of 4 seconds overlaid with the cue image",
