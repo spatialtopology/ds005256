@@ -17,8 +17,43 @@
   },
   "question": {
     "LongName": "Type of question in task-tomspunt, task-tomsaxe",
-    "Description": "Question which was asked in each trial",
-    "HED": "Organizational-property/Control-variable/#"
+    "Description": "Short code of the question which was asked for the block of task-tomspunt trials",
+    "HED": {
+      "admiring?": "Organizational-property/Control-variable/admiring",
+      "argument?": "Organizational-property/Control-variable/argument",
+      "both-hands?": "Organizational-property/Control-variable/both-hands",
+      "competing?": "Organizational-property/Control-variable/competing",
+      "healthy?": "Organizational-property/Control-variable/healthy",
+      "helping?": "Organizational-property/Control-variable/helping",
+      "lifting?": "Organizational-property/Control-variable/lifting",
+      "looking-at-camera?": "Organizational-property/Control-variable/looking-at-camera",
+      "looking-to-side?": "Organizational-property/Control-variable/looking-to-side",
+      "open-mouth?": "Organizational-property/Control-variable/open-mouth",
+      "pressing-button?": "Organizational-property/Control-variable/pressing-button",
+      "proud?": "Organizational-property/Control-variable/proud",
+      "reaching?": "Organizational-property/Control-variable/reaching",
+      "self-doubt?": "Organizational-property/Control-variable/self-doubt",
+      "self-protection?": "Organizational-property/Control-variable/self-protection",
+      "smiling?": "Organizational-property/Control-variable/smiling"
+    },
+    "Levels": {
+      "admiring?": "Block question: admiring?",
+      "argument?": "Block question: argument?",
+      "both-hands?": "Block question: both-hands?",
+      "competing?": "Block question: competing?",
+      "healthy?": "Block question: healthy?",
+      "helping?": "Block question: helping?",
+      "lifting?": "Block question: lifting?",
+      "looking-at-camera?": "Block question: looking-at-camera?",
+      "looking-to-side?": "Block question: looking-to-side?",
+      "open-mouth?": "Block question: open-mouth?",
+      "pressing-button?": "Block question: pressing-button?",
+      "proud?": "Block question: proud?",
+      "reaching?": "Block question: reaching?",
+      "self-doubt?": "Block question: self-doubt?",
+      "self-protection?": "Block question: self-protection?",
+      "smiling?": "Block question: smiling?"
+    }
   },
   "response_accuracy": {
     "LongName": "Correct or Incorrect response",
