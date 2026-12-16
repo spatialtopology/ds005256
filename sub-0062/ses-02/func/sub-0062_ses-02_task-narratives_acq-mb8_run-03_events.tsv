@@ -33,7 +33,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 222.224	3.968	rating_feeling	1030	595	Recovery-of-a-lost-one	prison	Text	n/a
 223.774	2.418	feeling_mouse_trajectory	1030	595	Recovery-of-a-lost-one	prison	Text	n/a
 226.241	0.017	rating_expectation	960	707	Recovery-of-a-lost-one	prison	Text	n/a
-226.291	-0.033	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
+226.291	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
 231.308	38.534	narrative_presentation	n/a	n/a	Crimes-of-love	prison	Text	task-narratives/Narrative4Situation8.txt
 269.842	3.818	rating_feeling	825	410	Crimes-of-love	prison	Text	n/a
 270.375	3.285	feeling_mouse_trajectory	825	410	Crimes-of-love	prison	Text	n/a
@@ -53,7 +53,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 370.797	3.977	rating_feeling	901	503	Erroneous-judgement	town	Text	n/a
 371.68	3.093	feeling_mouse_trajectory	901	503	Erroneous-judgement	town	Text	n/a
 374.821	0.017	rating_expectation	960	707	Erroneous-judgement	town	Text	n/a
-374.871	-0.033	expectation_mouse_trajectory	960	707	Erroneous-judgement	town	Text	n/a
+374.871	n/a	expectation_mouse_trajectory	960	707	Erroneous-judgement	town	Text	n/a
 380.897	10.393	narrative_presentation	n/a	n/a	Revolt	town	Text	task-narratives/Narrative3Situation3.txt
 391.29	2.502	rating_feeling	1075	579	Revolt	town	Text	n/a
 391.84	1.952	feeling_mouse_trajectory	1075	579	Revolt	town	Text	n/a

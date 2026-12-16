@@ -23,7 +23,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 117.884	2.933	rating_feeling	745	677	Supplication	city	Audio	n/a
 118.767	2.05	feeling_mouse_trajectory	745	677	Supplication	city	Audio	n/a
 121.92	0.05	rating_expectation	960	707	Supplication	city	Audio	n/a
-122.003	-0.033	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
+122.003	n/a	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
 128.018	5.977	narrative_presentation	n/a	n/a	Rivalry-of-kin	city	Audio	task-narratives/Narrative8Situation6.mp3
 133.995	2.052	rating_feeling	1277	524	Rivalry-of-kin	city	Audio	n/a
 134.378	1.668	feeling_mouse_trajectory	1277	524	Rivalry-of-kin	city	Audio	n/a
@@ -33,7 +33,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 155.869	3.985	rating_feeling	1066	664	Recovery-of-a-lost-one	beach	Audio	n/a
 156.769	3.085	feeling_mouse_trajectory	1066	664	Recovery-of-a-lost-one	beach	Audio	n/a
 159.894	0.025	rating_expectation	960	707	Recovery-of-a-lost-one	beach	Audio	n/a
-159.944	-0.025	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	beach	Audio	n/a
+159.944	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	beach	Audio	n/a
 166.949	11.279	narrative_presentation	n/a	n/a	Rivalry-of-superior-versus-inferior	beach	Audio	task-narratives/Narrative8Situation8.mp3
 178.228	2.335	rating_feeling	676	525	Rivalry-of-superior-versus-inferior	beach	Audio	n/a
 178.345	2.218	feeling_mouse_trajectory	676	525	Rivalry-of-superior-versus-inferior	beach	Audio	n/a

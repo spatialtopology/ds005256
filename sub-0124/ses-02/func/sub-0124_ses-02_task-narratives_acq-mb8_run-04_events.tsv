@@ -13,7 +13,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 101.773	3.99	rating_feeling	1081	590	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
 102.473	3.29	feeling_mouse_trajectory	1081	590	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
 105.806	0.017	rating_expectation	960	707	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
-105.856	-0.033	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
+105.856	n/a	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
 112.9	18.427	narrative_presentation	n/a	n/a	Murderous-adultury	town	Text	task-narratives/Narrative2Situation4.txt
 131.327	2.468	rating_feeling	596	414	Murderous-adultury	town	Text	n/a
 131.527	2.268	feeling_mouse_trajectory	596	414	Murderous-adultury	town	Text	n/a
@@ -48,7 +48,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 280.317	3.99	rating_feeling	835	587	Supplication	hospital	Text	n/a
 280.767	3.54	feeling_mouse_trajectory	835	587	Supplication	hospital	Text	n/a
 284.338	0.017	rating_expectation	960	707	Supplication	hospital	Text	n/a
-284.388	-0.033	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
+284.388	n/a	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
 290.433	14.409	narrative_presentation	n/a	n/a	Madness	hospital	Text	task-narratives/Narrative1Situation2.txt
 304.842	2.334	rating_feeling	741	517	Madness	hospital	Text	n/a
 305.509	1.668	feeling_mouse_trajectory	741	517	Madness	hospital	Text	n/a
@@ -63,7 +63,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 364.231	3.992	rating_feeling	713	502	Recovery-of-a-lost-one	town	Text	n/a
 364.847	3.376	feeling_mouse_trajectory	713	502	Recovery-of-a-lost-one	town	Text	n/a
 368.255	0.017	rating_expectation	960	707	Recovery-of-a-lost-one	town	Text	n/a
-368.305	-0.033	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
+368.305	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
 375.331	11.059	narrative_presentation	n/a	n/a	Slaying-of-kin-unrecognized	town	Text	task-narratives/Narrative1Situation5.txt
 386.39	2.234	rating_feeling	1160	536	Slaying-of-kin-unrecognized	town	Text	n/a
 386.957	1.668	feeling_mouse_trajectory	1160	536	Slaying-of-kin-unrecognized	town	Text	n/a

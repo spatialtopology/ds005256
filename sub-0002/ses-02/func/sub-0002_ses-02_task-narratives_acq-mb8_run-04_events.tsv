@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 33.93	3.97	rating_feeling	962.0	533.0	An-enemy-loved	forest	Text	n/a
 34.496	3.404	feeling_mouse_trajectory	962.0	533.0	An-enemy-loved	forest	Text	n/a
 37.994	0.019	rating_expectation	960.0	707.0	An-enemy-loved	forest	Text	n/a
-38.044	-0.031	expectation_mouse_trajectory	960.0	707.0	An-enemy-loved	forest	Text	n/a
+38.044	n/a	expectation_mouse_trajectory	960.0	707.0	An-enemy-loved	forest	Text	n/a
 44.059	36.186	narrative_presentation	n/a	n/a	Enmity-of-kin	forest	Text	task-narratives/Narrative2Situation2.txt
 80.245	3.853	rating_feeling	761.0	568.0	Enmity-of-kin	forest	Text	n/a
 81.662	2.436	feeling_mouse_trajectory	761.0	568.0	Enmity-of-kin	forest	Text	n/a
@@ -18,7 +18,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 131.228	3.985	rating_feeling	721.0	569.0	Murderous-adultury	town	Text	n/a
 132.112	3.102	feeling_mouse_trajectory	721.0	569.0	Murderous-adultury	town	Text	n/a
 135.247	0.017	rating_expectation	960.0	707.0	Murderous-adultury	town	Text	n/a
-135.297	-0.033	expectation_mouse_trajectory	960.0	707.0	Murderous-adultury	town	Text	n/a
+135.297	n/a	expectation_mouse_trajectory	960.0	707.0	Murderous-adultury	town	Text	n/a
 142.313	16.741	narrative_presentation	n/a	n/a	Daring-Enterprise	town	Text	task-narratives/Narrative2Situation5.txt
 159.054	3.983	rating_feeling	822.0	503.0	Daring-Enterprise	town	Text	n/a
 161.937	1.1	feeling_mouse_trajectory	822.0	503.0	Daring-Enterprise	town	Text	n/a
@@ -58,12 +58,12 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 334.505	3.467	rating_feeling	853.0	638.0	Murderous-adultury	hospital	Text	n/a
 336.738	1.233	feeling_mouse_trajectory	853.0	638.0	Murderous-adultury	hospital	Text	n/a
 338.529	0.184	rating_expectation	960.0	707.0	Murderous-adultury	hospital	Text	n/a
-338.745	-0.033	expectation_mouse_trajectory	960.0	707.0	Murderous-adultury	hospital	Text	n/a
+338.745	n/a	expectation_mouse_trajectory	960.0	707.0	Murderous-adultury	hospital	Text	n/a
 345.623	18.426	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	town	Text	task-narratives/Narrative1Situation4.txt
 364.049	3.7	rating_feeling	793.0	646.0	Recovery-of-a-lost-one	town	Text	n/a
 366.132	1.617	feeling_mouse_trajectory	793.0	646.0	Recovery-of-a-lost-one	town	Text	n/a
 368.066	0.15	rating_expectation	960.0	707.0	Recovery-of-a-lost-one	town	Text	n/a
-368.25	-0.033	expectation_mouse_trajectory	960.0	707.0	Recovery-of-a-lost-one	town	Text	n/a
+368.25	n/a	expectation_mouse_trajectory	960.0	707.0	Recovery-of-a-lost-one	town	Text	n/a
 375.134	11.057	narrative_presentation	n/a	n/a	Slaying-of-kin-unrecognized	town	Text	task-narratives/Narrative1Situation5.txt
 386.191	2.389	rating_feeling	769.0	651.0	Slaying-of-kin-unrecognized	town	Text	n/a
 387.158	1.422	feeling_mouse_trajectory	769.0	651.0	Slaying-of-kin-unrecognized	town	Text	n/a

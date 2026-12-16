@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 41.019	3.968	rating_feeling	912	563	Slaying-of-kin-unrecognized	town	Text	n/a
 42.735	2.252	feeling_mouse_trajectory	912	563	Slaying-of-kin-unrecognized	town	Text	n/a
 45.083	0.017	rating_expectation	960	707	Slaying-of-kin-unrecognized	town	Text	n/a
-45.133	-0.033	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	town	Text	n/a
+45.133	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	town	Text	n/a
 53.15	17.094	narrative_presentation	n/a	n/a	Erroneous-judgement	town	Text	task-narratives/Narrative3Situation2.txt
 70.245	2.39	rating_feeling	1051	530	Erroneous-judgement	town	Text	n/a
 71.445	1.19	feeling_mouse_trajectory	1051	530	Erroneous-judgement	town	Text	n/a
@@ -13,7 +13,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 90.752	2.333	rating_feeling	851	512	Revolt	town	Text	n/a
 92.035	1.05	feeling_mouse_trajectory	851	512	Revolt	town	Text	n/a
 94.768	0.017	rating_expectation	960	707	Revolt	town	Text	n/a
-94.834	-0.05	expectation_mouse_trajectory	960	707	Revolt	town	Text	n/a
+94.834	n/a	expectation_mouse_trajectory	960	707	Revolt	town	Text	n/a
 99.834	28.151	narrative_presentation	n/a	n/a	The-enigma	city	Text	task-narratives/Narrative3Situation4.txt
 127.985	3.219	rating_feeling	951	475	The-enigma	city	Text	n/a
 129.318	1.885	feeling_mouse_trajectory	951	475	The-enigma	city	Text	n/a

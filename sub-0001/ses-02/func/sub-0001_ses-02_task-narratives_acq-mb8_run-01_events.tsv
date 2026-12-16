@@ -8,7 +8,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 76.024	3.971	rating_feeling	785	602	Adultery	prison	Audio	n/a
 78.374	1.621	feeling_mouse_trajectory	785	602	Adultery	prison	Audio	n/a
 80.047	0.019	rating_expectation	960	707	Adultery	prison	Audio	n/a
-80.097	-0.031	expectation_mouse_trajectory	960	707	Adultery	prison	Audio	n/a
+80.097	n/a	expectation_mouse_trajectory	960	707	Adultery	prison	Audio	n/a
 92.238	7.332	narrative_presentation	n/a	n/a	Pursuit	prison	Audio	task-narratives/Narrative7Situation3.mp3
 99.57	1.851	rating_feeling	761	585	Pursuit	prison	Audio	n/a
 100.12	1.301	feeling_mouse_trajectory	761	585	Pursuit	prison	Audio	n/a
@@ -33,7 +33,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 188.162	3.6	rating_feeling	817	566	Involuntary-crimes-of-love	hospital	Audio	n/a
 189.929	1.833	feeling_mouse_trajectory	817	566	Involuntary-crimes-of-love	hospital	Audio	n/a
 192.185	0.017	rating_expectation	960	707	Involuntary-crimes-of-love	hospital	Audio	n/a
-192.252	-0.05	expectation_mouse_trajectory	960	707	Involuntary-crimes-of-love	hospital	Audio	n/a
+192.252	n/a	expectation_mouse_trajectory	960	707	Involuntary-crimes-of-love	hospital	Audio	n/a
 198.372	8.102	narrative_presentation	n/a	n/a	An-enemy-loved	hospital	Audio	task-narratives/Narrative7Situation8.mp3
 206.474	2.205	rating_feeling	691	510	An-enemy-loved	hospital	Audio	n/a
 207.307	1.372	feeling_mouse_trajectory	691	510	An-enemy-loved	hospital	Audio	n/a
@@ -73,7 +73,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 357.381	3.968	rating_feeling	863	601	Rivalry-of-kin	city	Audio	n/a
 358.665	2.685	feeling_mouse_trajectory	863	601	Rivalry-of-kin	city	Audio	n/a
 361.399	0.017	rating_expectation	960	707	Rivalry-of-kin	city	Audio	n/a
-361.449	-0.033	expectation_mouse_trajectory	960	707	Rivalry-of-kin	city	Audio	n/a
+361.449	n/a	expectation_mouse_trajectory	960	707	Rivalry-of-kin	city	Audio	n/a
 368.578	10.162	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	beach	Audio	task-narratives/Narrative8Situation7.mp3
 378.74	3.567	rating_feeling	765	491	Recovery-of-a-lost-one	beach	Audio	n/a
 379.29	3.017	feeling_mouse_trajectory	765	491	Recovery-of-a-lost-one	beach	Audio	n/a

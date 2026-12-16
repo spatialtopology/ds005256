@@ -52,7 +52,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 304.716	3.968	rating_feeling	806.0	561.0	Madness	hospital	Text	n/a
 306.932	1.752	feeling_mouse_trajectory	806.0	561.0	Madness	hospital	Text	n/a
 308.732	0.027	rating_expectation	960	707	Madness	hospital	Text	n/a
-308.899	-0.14	expectation_mouse_trajectory	960	707	Madness	hospital	Text	n/a
+308.899	n/a	expectation_mouse_trajectory	960	707	Madness	hospital	Text	n/a
 313.799	20.778	narrative_presentation	n/a	n/a	Murderous-adultury	hospital	Text	task-narratives/Narrative1Situation3.txt
 334.577	1.517	rating_feeling	748.0	559.0	Murderous-adultury	hospital	Text	n/a
 335.177	0.917	feeling_mouse_trajectory	748.0	559.0	Murderous-adultury	hospital	Text	n/a

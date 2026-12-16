@@ -43,7 +43,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 257.38	2.033	rating_feeling	868	452	Mistaken-jealousy	beach	Audio	n/a
 257.78	1.633	feeling_mouse_trajectory	868	452	Mistaken-jealousy	beach	Audio	n/a
 261.404	0.017	rating_expectation	960	707	Mistaken-jealousy	beach	Audio	n/a
-261.471	-0.05	expectation_mouse_trajectory	960	707	Mistaken-jealousy	beach	Audio	n/a
+261.471	n/a	expectation_mouse_trajectory	960	707	Mistaken-jealousy	beach	Audio	n/a
 267.476	25.972	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	town	Audio	task-narratives/Narrative6Situation1.mp3
 293.448	2.689	rating_feeling	1209	445	Recovery-of-a-lost-one	town	Audio	n/a
 294.448	1.689	feeling_mouse_trajectory	1209	445	Recovery-of-a-lost-one	town	Audio	n/a
@@ -58,7 +58,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 357.549	3.45	rating_feeling	867	438	Revolt	town	Audio	n/a
 358.249	2.75	feeling_mouse_trajectory	867	438	Revolt	town	Audio	n/a
 361.575	0.134	rating_expectation	960	707	Revolt	town	Audio	n/a
-361.825	-0.116	expectation_mouse_trajectory	960	707	Revolt	town	Audio	n/a
+361.825	n/a	expectation_mouse_trajectory	960	707	Revolt	town	Audio	n/a
 367.646	11.986	narrative_presentation	n/a	n/a	Loss-of-loved-one	swamp	Audio	task-narratives/Narrative6Situation4.mp3
 379.631	2.623	rating_feeling	617	472	Loss-of-loved-one	swamp	Audio	n/a
 380.531	1.723	feeling_mouse_trajectory	617	472	Loss-of-loved-one	swamp	Audio	n/a

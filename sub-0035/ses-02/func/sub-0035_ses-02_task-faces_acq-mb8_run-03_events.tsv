@@ -151,7 +151,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 213.735	1.474	rating_mouse_trajectory	0.6804	age	disgust	female	WC	old	n/a
 216.276	2.044	face	n/a	age	pain	female	EA	young	task-faces/7Pain_Model4_1Female_2EA_1Young.mp4
 218.32	0.339	rating	0.466	age	pain	female	EA	young	n/a
-218.703	-0.044	rating_mouse_trajectory	0.466	age	pain	female	EA	young	n/a
+218.703	n/a	rating_mouse_trajectory	0.466	age	pain	female	EA	young	n/a
 221.244	1.311	face	n/a	age	sad	male	WC	old	task-faces/6Sad_Model1_2Male_1WC_2Old.mp4
 222.555	0.787	rating	0.6218	age	sad	male	WC	old	n/a
 222.638	0.704	rating_mouse_trajectory	0.6218	age	sad	male	WC	old	n/a

@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 59.148	3.383	rating_feeling	801	449	Deliverance	prison	Audio	n/a
 60.631	1.9	feeling_mouse_trajectory	801	449	Deliverance	prison	Audio	n/a
 63.218	0.159	rating_expectation	960	707	Deliverance	prison	Audio	n/a
-63.434	-0.058	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
+63.434	n/a	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
 70.522	5.947	narrative_presentation	n/a	n/a	Adultery	prison	Audio	task-narratives/Narrative7Situation2.mp3
 76.469	2.221	rating_feeling	868	416	Adultery	prison	Audio	n/a
 77.269	1.421	feeling_mouse_trajectory	868	416	Adultery	prison	Audio	n/a
@@ -78,7 +78,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 391.521	3.97	rating_feeling	808	516	Recovery-of-a-lost-one	beach	Audio	n/a
 392.704	2.787	feeling_mouse_trajectory	808	516	Recovery-of-a-lost-one	beach	Audio	n/a
 395.558	0.018	rating_expectation	960	707	Recovery-of-a-lost-one	beach	Audio	n/a
-396.008	-0.432	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	beach	Audio	n/a
+396.008	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	beach	Audio	n/a
 402.613	11.294	narrative_presentation	n/a	n/a	Rivalry-of-superior-versus-inferior	beach	Audio	task-narratives/Narrative8Situation8.mp3
 413.907	2.952	rating_feeling	848	488	Rivalry-of-superior-versus-inferior	beach	Audio	n/a
 414.59	2.268	feeling_mouse_trajectory	848	488	Rivalry-of-superior-versus-inferior	beach	Audio	n/a

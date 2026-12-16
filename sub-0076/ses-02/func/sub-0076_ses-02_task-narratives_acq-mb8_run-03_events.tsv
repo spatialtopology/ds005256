@@ -68,7 +68,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 454.676	3.817	rating_feeling	761	584	Deliverance	city	Text	n/a
 456.176	2.317	feeling_mouse_trajectory	761	584	Deliverance	city	Text	n/a
 458.702	0.033	rating_expectation	960	707	Deliverance	city	Text	n/a
-458.769	-0.033	expectation_mouse_trajectory	960	707	Deliverance	city	Text	n/a
+458.769	n/a	expectation_mouse_trajectory	960	707	Deliverance	city	Text	n/a
 465.777	15.077	narrative_presentation	n/a	n/a	Remorse	city	Text	task-narratives/Narrative3Situation6.txt
 480.853	2.018	rating_feeling	1058	567	Remorse	city	Text	n/a
 481.52	1.351	feeling_mouse_trajectory	1058	567	Remorse	city	Text	n/a

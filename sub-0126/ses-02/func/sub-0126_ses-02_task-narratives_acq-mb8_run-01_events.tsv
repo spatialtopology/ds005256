@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 23.16	3.333	rating_feeling	789	554	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
 24.126	2.367	feeling_mouse_trajectory	789	554	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
 27.219	0.067	rating_expectation	960	707	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
-27.319	-0.033	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
+27.319	n/a	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
 34.408	8.777	narrative_presentation	n/a	n/a	Abduction	town	Audio	task-narratives/Narrative8Situation2.mp3
 43.184	3.969	rating_feeling	743	511	Abduction	town	Audio	n/a
 44.051	3.102	feeling_mouse_trajectory	743	511	Abduction	town	Audio	n/a
@@ -13,7 +13,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 77.449	3.633	rating_feeling	948	582	Adultery	town	Audio	n/a
 77.999	3.083	feeling_mouse_trajectory	948	582	Adultery	town	Audio	n/a
 81.492	0.067	rating_expectation	960	707	Adultery	town	Audio	n/a
-81.575	-0.016	expectation_mouse_trajectory	960	707	Adultery	town	Audio	n/a
+81.575	n/a	expectation_mouse_trajectory	960	707	Adultery	town	Audio	n/a
 88.563	12.617	narrative_presentation	n/a	n/a	Obtaining	city	Audio	task-narratives/Narrative8Situation4.mp3
 101.179	3.705	rating_feeling	776	476	Obtaining	city	Audio	n/a
 102.179	2.705	feeling_mouse_trajectory	776	476	Obtaining	city	Audio	n/a
@@ -68,7 +68,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 348.074	3.968	rating_feeling	1264	533	Recovery-of-a-lost-one	park	Audio	n/a
 348.507	3.535	feeling_mouse_trajectory	1264	533	Recovery-of-a-lost-one	park	Audio	n/a
 352.098	0.027	rating_expectation	960	707	Recovery-of-a-lost-one	park	Audio	n/a
-352.148	-0.023	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	park	Audio	n/a
+352.148	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	park	Audio	n/a
 359.154	8.786	narrative_presentation	n/a	n/a	Supplication	park	Audio	task-narratives/Narrative7Situation6.mp3
 367.94	3.038	rating_feeling	1160	606	Supplication	park	Audio	n/a
 369.19	1.788	feeling_mouse_trajectory	1160	606	Supplication	park	Audio	n/a

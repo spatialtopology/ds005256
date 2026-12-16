@@ -28,7 +28,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 134.061	3.99	rating_feeling	1003	518	Rivalry-of-kin	city	Audio	n/a
 134.894	3.157	feeling_mouse_trajectory	1003	518	Rivalry-of-kin	city	Audio	n/a
 138.086	0.017	rating_expectation	960	707	Rivalry-of-kin	city	Audio	n/a
-138.136	-0.033	expectation_mouse_trajectory	960	707	Rivalry-of-kin	city	Audio	n/a
+138.136	n/a	expectation_mouse_trajectory	960	707	Rivalry-of-kin	city	Audio	n/a
 145.172	10.792	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	beach	Audio	task-narratives/Narrative8Situation7.mp3
 155.964	2.034	rating_feeling	739	454	Recovery-of-a-lost-one	beach	Audio	n/a
 156.347	1.651	feeling_mouse_trajectory	739	454	Recovery-of-a-lost-one	beach	Audio	n/a
@@ -43,7 +43,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 199.527	3.283	rating_feeling	1006	533	Slaying-of-kin-unrecognized	beach	Audio	n/a
 200.477	2.333	feeling_mouse_trajectory	1006	533	Slaying-of-kin-unrecognized	beach	Audio	n/a
 203.555	0.3	rating_expectation	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
-203.888	-0.033	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
+203.888	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
 209.626	54.278	narrative_presentation	n/a	n/a	Deliverance	prison	Audio	task-narratives/Narrative7Situation1.mp3
 263.904	3.535	rating_feeling	622	430	Deliverance	prison	Audio	n/a
 264.321	3.118	feeling_mouse_trajectory	622	430	Deliverance	prison	Audio	n/a

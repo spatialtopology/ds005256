@@ -13,7 +13,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 70.6	3.969	rating_feeling	981	395	Murderous-adultury	hospital	Text	n/a
 72.033	2.535	feeling_mouse_trajectory	981	395	Murderous-adultury	hospital	Text	n/a
 74.617	0.017	rating_expectation	960	707	Murderous-adultury	hospital	Text	n/a
-74.667	-0.033	expectation_mouse_trajectory	960	707	Murderous-adultury	hospital	Text	n/a
+74.667	n/a	expectation_mouse_trajectory	960	707	Murderous-adultury	hospital	Text	n/a
 81.684	18.428	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	town	Text	task-narratives/Narrative1Situation4.txt
 100.111	1.734	rating_feeling	817	438	Recovery-of-a-lost-one	town	Text	n/a
 100.761	1.084	feeling_mouse_trajectory	817	438	Recovery-of-a-lost-one	town	Text	n/a
@@ -28,7 +28,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 156.465	3.35	rating_feeling	936	362	An-enemy-loved	town	Text	n/a
 158.115	1.7	feeling_mouse_trajectory	936	362	An-enemy-loved	town	Text	n/a
 160.483	0.017	rating_expectation	960	707	An-enemy-loved	town	Text	n/a
-160.549	-0.049	expectation_mouse_trajectory	960	707	An-enemy-loved	town	Text	n/a
+160.549	n/a	expectation_mouse_trajectory	960	707	An-enemy-loved	town	Text	n/a
 167.549	22.111	narrative_presentation	n/a	n/a	Fatal-imprudence	prison	Text	task-narratives/Narrative1Situation7.txt
 189.66	2.802	rating_feeling	1124	489	Fatal-imprudence	prison	Text	n/a
 190.41	2.052	feeling_mouse_trajectory	1124	489	Fatal-imprudence	prison	Text	n/a

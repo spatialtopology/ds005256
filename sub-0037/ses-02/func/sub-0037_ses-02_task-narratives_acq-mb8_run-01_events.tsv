@@ -53,7 +53,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 278.436	3.968	rating_feeling	638	418	Abduction	town	Audio	n/a
 279.436	2.968	feeling_mouse_trajectory	638	418	Abduction	town	Audio	n/a
 282.461	0.017	rating_expectation	960	707	Abduction	town	Audio	n/a
-282.528	-0.05	expectation_mouse_trajectory	960	707	Abduction	town	Audio	n/a
+282.528	n/a	expectation_mouse_trajectory	960	707	Abduction	town	Audio	n/a
 290.517	22.148	narrative_presentation	n/a	n/a	Adultery	town	Audio	task-narratives/Narrative8Situation3.mp3
 312.665	2.202	rating_feeling	630	448	Adultery	town	Audio	n/a
 313.132	1.735	feeling_mouse_trajectory	630	448	Adultery	town	Audio	n/a
@@ -88,4 +88,4 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 434.587	3.917	rating_feeling	851	523	Slaying-of-kin-unrecognized	beach	Audio	n/a
 435.187	3.317	feeling_mouse_trajectory	851	523	Slaying-of-kin-unrecognized	beach	Audio	n/a
 438.623	0.155	rating_expectation	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
-438.807	-0.028	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
+438.807	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a

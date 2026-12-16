@@ -139,7 +139,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 205.82	0.685	rating_mouse_trajectory	0.4943	sex	fear	female	EA	old	n/a
 208.545	1.31	face	n/a	sex	fear	male	EA	young	task-faces/3Fear_Model4_2Male_2EA_1Young.mp4
 209.855	0.7	rating	0.462	sex	fear	male	EA	young	n/a
-210.572	-0.017	rating_mouse_trajectory	0.462	sex	fear	male	EA	young	n/a
+210.555	0	rating_mouse_trajectory	0.462	sex	fear	male	EA	young	n/a
 212.775	1.299	face	n/a	sex	sad	female	EA	young	task-faces/6Sad_Model2_1Female_2EA_1Young.mp4
 214.073	0.818	rating	0.5975	sex	sad	female	EA	young	n/a
 214.523	0.368	rating_mouse_trajectory	0.5975	sex	sad	female	EA	young	n/a
@@ -154,7 +154,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 228.012	1.174	rating_mouse_trajectory	0.1424	sex	fear	male	WC	young	n/a
 229.418	1.312	face	n/a	sex	anger	male	African	old	task-faces/5Anger_Model3_2Male_3African_2Old.mp4
 230.729	1.35	rating	0.462	sex	anger	male	African	old	n/a
-232.096	-0.017	rating_mouse_trajectory	0.462	sex	anger	male	African	old	n/a
+232.079	0	rating_mouse_trajectory	0.462	sex	anger	male	African	old	n/a
 232.652	2.046	face	n/a	sex	pleasure	female	African	old	task-faces/8Pleasure_Model5_1Female_3African_2Old.mp4
 234.698	0.855	rating	0.1404	sex	pleasure	female	African	old	n/a
 234.998	0.555	rating_mouse_trajectory	0.1404	sex	pleasure	female	African	old	n/a
@@ -213,7 +213,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 314.294	0.475	rating_mouse_trajectory	1.0	sex	pain	female	EA	young	n/a
 316.818	1.311	face	n/a	sex	happy	female	EA	old	task-faces/1Happy_Model3_1Female_2EA_2Old.mp4
 318.129	1.333	rating	0.468	sex	happy	female	EA	old	n/a
-319.479	-0.017	rating_mouse_trajectory	0.468	sex	happy	female	EA	old	n/a
+319.462	0	rating_mouse_trajectory	0.468	sex	happy	female	EA	old	n/a
 321.053	2.044	face	n/a	sex	pleasure	male	EA	young	task-faces/8Pleasure_Model2_2Male_2EA_1Young.mp4
 323.097	0.805	rating	0.1889	sex	pleasure	male	EA	young	n/a
 323.514	0.389	rating_mouse_trajectory	0.1889	sex	pleasure	male	EA	young	n/a

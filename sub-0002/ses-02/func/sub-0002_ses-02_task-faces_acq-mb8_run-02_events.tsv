@@ -202,7 +202,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 318.792	1.601	rating_mouse_trajectory	0.7836	sex	happy	female	EA	old	n/a
 321.457	2.07	face	n/a	sex	pleasure	male	EA	young	task-faces/8Pleasure_Model2_2Male_2EA_1Young.mp4
 323.527	0.483	rating	0.46	sex	pleasure	male	EA	young	n/a
-324.027	-0.017	rating_mouse_trajectory	0.46	sex	pleasure	male	EA	young	n/a
+324.01	0	rating_mouse_trajectory	0.46	sex	pleasure	male	EA	young	n/a
 326.441	1.321	face	n/a	sex	happy	male	African	old	task-faces/1Happy_Model5_2Male_3African_2Old.mp4
 327.762	n/a	rating	n/a	sex	happy	male	African	old	n/a
 329.684	1.296	face	n/a	sex	sad	female	WC	old	task-faces/6Sad_Model2_1Female_1WC_2Old.mp4
@@ -216,7 +216,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 346.902	1.367	rating_mouse_trajectory	0.0676	sex	pain	female	WC	young	n/a
 349.324	1.313	face	n/a	sex	surprise	male	EA	young	task-faces/2Surprise_Model4_2Male_2EA_1Young.mp4
 350.637	0.733	rating	0.462	sex	surprise	male	EA	young	n/a
-351.387	-0.017	rating_mouse_trajectory	0.462	sex	surprise	male	EA	young	n/a
+351.37	0	rating_mouse_trajectory	0.462	sex	surprise	male	EA	young	n/a
 353.541	2.048	face	n/a	sex	pleasure	male	WC	old	task-faces/8Pleasure_Model3_2Male_1WC_2Old.mp4
 355.589	n/a	rating	n/a	sex	pleasure	male	WC	old	n/a
 359.508	2.05	face	n/a	sex	pleasure	female	WC	young	task-faces/8Pleasure_Model5_1Female_1WC_1Young.mp4
@@ -247,7 +247,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 402.106	1.383	rating_mouse_trajectory	0.4134	sex	pleasure	male	African	old	n/a
 405.974	1.318	face	n/a	sex	anger	female	African	old	task-faces/5Anger_Model2_1Female_3African_2Old.mp4
 407.292	1.267	rating	0.464	sex	anger	female	African	old	n/a
-408.575	-0.017	rating_mouse_trajectory	0.464	sex	anger	female	African	old	n/a
+408.559	0	rating_mouse_trajectory	0.464	sex	anger	female	African	old	n/a
 410.207	1.303	face	n/a	sex	anger	male	WC	young	task-faces/5Anger_Model1_2Male_1WC_1Young.mp4
 411.51	n/a	rating	n/a	sex	anger	male	WC	young	n/a
 413.414	1.313	face	n/a	sex	sad	female	EA	old	task-faces/6Sad_Model3_1Female_2EA_2Old.mp4
@@ -255,4 +255,4 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 415.111	1.192	rating_mouse_trajectory	0.646	sex	sad	female	EA	old	n/a
 416.633	1.313	face	n/a	sex	surprise	female	WC	old	task-faces/2Surprise_Model2_1Female_1WC_2Old.mp4
 417.946	0.417	rating	0.464	sex	surprise	female	WC	old	n/a
-418.379	-0.017	rating_mouse_trajectory	0.464	sex	surprise	female	WC	old	n/a
+418.363	0	rating_mouse_trajectory	0.464	sex	surprise	female	WC	old	n/a

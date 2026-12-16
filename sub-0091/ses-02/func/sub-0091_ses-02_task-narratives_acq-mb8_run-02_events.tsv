@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 20.422	3.975	rating_feeling	1004	393	Enmity-of-kin	prison	Audio	n/a
 21.339	3.058	feeling_mouse_trajectory	1004	393	Enmity-of-kin	prison	Audio	n/a
 24.464	0.017	rating_expectation	960.0	707.0	Enmity-of-kin	prison	Audio	n/a
-24.531	-0.05	expectation_mouse_trajectory	960.0	707.0	Enmity-of-kin	prison	Audio	n/a
+24.531	n/a	expectation_mouse_trajectory	960.0	707.0	Enmity-of-kin	prison	Audio	n/a
 31.545	28.11	narrative_presentation	n/a	n/a	All-sacrificed-for-passion	prison	Audio	task-narratives/Narrative5Situation2.mp3
 59.655	3.151	rating_feeling	1104	385	All-sacrificed-for-passion	prison	Audio	n/a
 60.289	2.518	feeling_mouse_trajectory	1104	385	All-sacrificed-for-passion	prison	Audio	n/a
@@ -13,7 +13,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 84.071	3.35	rating_feeling	827	300	Discovery-of-dishonour-of-loved-one	prison	Audio	n/a
 84.487	2.933	feeling_mouse_trajectory	827	300	Discovery-of-dishonour-of-loved-one	prison	Audio	n/a
 88.097	0.034	rating_expectation	960.0	707.0	Discovery-of-dishonour-of-loved-one	prison	Audio	n/a
-88.33	-0.2	expectation_mouse_trajectory	960.0	707.0	Discovery-of-dishonour-of-loved-one	prison	Audio	n/a
+88.33	n/a	expectation_mouse_trajectory	960.0	707.0	Discovery-of-dishonour-of-loved-one	prison	Audio	n/a
 93.151	20.153	narrative_presentation	n/a	n/a	Crimes-of-love	park	Audio	task-narratives/Narrative5Situation4.mp3
 113.304	2.957	rating_feeling	930	371	Crimes-of-love	park	Audio	n/a
 113.771	2.491	feeling_mouse_trajectory	930	371	Crimes-of-love	park	Audio	n/a
@@ -81,7 +81,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 472.76	3.033	rating_feeling	917	455	Falling-prey-to-misfortune	city	Audio	n/a
 475.393	0.4	feeling_mouse_trajectory	917	455	Falling-prey-to-misfortune	city	Audio	n/a
 476.799	0.022	rating_expectation	960.0	707.0	Falling-prey-to-misfortune	city	Audio	n/a
-477.183	-0.362	expectation_mouse_trajectory	960.0	707.0	Falling-prey-to-misfortune	city	Audio	n/a
+477.183	n/a	expectation_mouse_trajectory	960.0	707.0	Falling-prey-to-misfortune	city	Audio	n/a
 484.868	9.315	narrative_presentation	n/a	n/a	Madness	city	Audio	task-narratives/Narrative6Situation9.mp3
 494.183	3.001	rating_feeling	754	324	Madness	city	Audio	n/a
 494.6	2.585	feeling_mouse_trajectory	754	324	Madness	city	Audio	n/a

@@ -18,7 +18,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 127.929	3.985	rating_feeling	815	511	The-enigma	city	Text	n/a
 128.396	3.518	feeling_mouse_trajectory	815	511	The-enigma	city	Text	n/a
 131.962	0.017	rating_expectation	960	707	The-enigma	city	Text	n/a
-132.195	-0.216	expectation_mouse_trajectory	960	707	The-enigma	city	Text	n/a
+132.195	n/a	expectation_mouse_trajectory	960	707	The-enigma	city	Text	n/a
 139.03	15.085	narrative_presentation	n/a	n/a	Deliverance	city	Text	task-narratives/Narrative3Situation5.txt
 154.114	1.821	rating_feeling	811	537	Deliverance	city	Text	n/a
 154.531	1.405	feeling_mouse_trajectory	811	537	Deliverance	city	Text	n/a
@@ -78,7 +78,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 512.972	3.988	rating_feeling	882	446	Recovery-of-a-lost-one	prison	Text	n/a
 513.756	3.204	feeling_mouse_trajectory	882	446	Recovery-of-a-lost-one	prison	Text	n/a
 516.992	0.019	rating_expectation	960	707	Recovery-of-a-lost-one	prison	Text	n/a
-517.059	-0.047	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
+517.059	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
 522.072	38.538	narrative_presentation	n/a	n/a	Crimes-of-love	prison	Text	task-narratives/Narrative4Situation8.txt
 560.611	2.27	rating_feeling	636	423	Crimes-of-love	prison	Text	n/a
 561.077	1.803	feeling_mouse_trajectory	636	423	Crimes-of-love	prison	Text	n/a

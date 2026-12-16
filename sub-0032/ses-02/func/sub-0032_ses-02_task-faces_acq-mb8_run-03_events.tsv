@@ -63,7 +63,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 93.22	0.573	rating_mouse_trajectory	0.2981	intensity	anger	male	EA	young	n/a
 94.747	1.307	face	n/a	intensity	fear	female	EA	young	task-faces/3Fear_Model2_1Female_2EA_1Young.mp4
 96.054	0.739	rating	0.466	intensity	fear	female	EA	young	n/a
-97.004	-0.211	rating_mouse_trajectory	0.466	intensity	fear	female	EA	young	n/a
+97.004	n/a	rating_mouse_trajectory	0.466	intensity	fear	female	EA	young	n/a
 98.977	1.311	face	n/a	intensity	surprise	male	EA	young	task-faces/2Surprise_Model2_2Male_2EA_1Young.mp4
 100.289	1.754	rating	0.1242	intensity	surprise	male	EA	young	n/a
 100.789	1.254	rating_mouse_trajectory	0.1242	intensity	surprise	male	EA	young	n/a
@@ -247,7 +247,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 361.186	0.49	rating_mouse_trajectory	0.3163	intensity	surprise	male	African	old	n/a
 362.697	2.04	face	n/a	intensity	pleasure	male	EA	old	task-faces/8Pleasure_Model4_2Male_2EA_2Old.mp4
 364.738	0.339	rating	0.466	intensity	pleasure	male	EA	old	n/a
-365.121	-0.045	rating_mouse_trajectory	0.466	intensity	pleasure	male	EA	old	n/a
+365.121	n/a	rating_mouse_trajectory	0.466	intensity	pleasure	male	EA	old	n/a
 366.66	2.045	face	n/a	intensity	pain	female	WC	old	task-faces/7Pain_Model5_1Female_1WC_2Old.mp4
 368.706	1.871	rating	0.5611	intensity	pain	female	WC	old	n/a
 370.072	0.504	rating_mouse_trajectory	0.5611	intensity	pain	female	WC	old	n/a

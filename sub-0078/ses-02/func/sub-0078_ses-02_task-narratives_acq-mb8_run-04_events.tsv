@@ -63,7 +63,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 364.059	3.9	rating_feeling	939	414	Recovery-of-a-lost-one	town	Text	n/a
 364.825	3.133	feeling_mouse_trajectory	939	414	Recovery-of-a-lost-one	town	Text	n/a
 368.081	0.083	rating_expectation	960	707	Recovery-of-a-lost-one	town	Text	n/a
-368.214	-0.05	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
+368.214	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
 375.176	11.057	narrative_presentation	n/a	n/a	Slaying-of-kin-unrecognized	town	Text	task-narratives/Narrative1Situation5.txt
 386.234	2.234	rating_feeling	951	464	Slaying-of-kin-unrecognized	town	Text	n/a
 386.884	1.584	feeling_mouse_trajectory	951	464	Slaying-of-kin-unrecognized	town	Text	n/a
@@ -73,7 +73,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 420.449	3.667	rating_feeling	998	451	An-enemy-loved	town	Text	n/a
 421.299	2.817	feeling_mouse_trajectory	998	451	An-enemy-loved	town	Text	n/a
 424.465	0.151	rating_expectation	960	707	An-enemy-loved	town	Text	n/a
-424.665	-0.049	expectation_mouse_trajectory	960	707	An-enemy-loved	town	Text	n/a
+424.665	n/a	expectation_mouse_trajectory	960	707	An-enemy-loved	town	Text	n/a
 431.531	22.111	narrative_presentation	n/a	n/a	Fatal-imprudence	prison	Text	task-narratives/Narrative1Situation7.txt
 453.642	3.757	rating_feeling	986	459	Fatal-imprudence	prison	Text	n/a
 454.508	2.89	feeling_mouse_trajectory	986	459	Fatal-imprudence	prison	Text	n/a

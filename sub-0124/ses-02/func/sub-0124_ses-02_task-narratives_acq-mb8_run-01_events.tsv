@@ -43,7 +43,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 199.333	3.968	rating_feeling	1088	586	Slaying-of-kin-unrecognized	beach	Audio	n/a
 200.483	2.818	feeling_mouse_trajectory	1088	586	Slaying-of-kin-unrecognized	beach	Audio	n/a
 203.358	0.026	rating_expectation	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
-203.408	-0.024	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
+203.408	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
 209.43	54.28	narrative_presentation	n/a	n/a	Deliverance	prison	Audio	task-narratives/Narrative7Situation1.mp3
 263.711	2.337	rating_feeling	796	591	Deliverance	prison	Audio	n/a
 264.461	1.587	feeling_mouse_trajectory	796	591	Deliverance	prison	Audio	n/a
@@ -58,7 +58,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 304.26	3.517	rating_feeling	669	548	Pursuit	prison	Audio	n/a
 305.294	2.483	feeling_mouse_trajectory	669	548	Pursuit	prison	Audio	n/a
 308.284	0.12	rating_expectation	960	707	Pursuit	prison	Audio	n/a
-308.434	-0.03	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
+308.434	n/a	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
 315.337	11.477	narrative_presentation	n/a	n/a	Conflict-with-a-god	park	Audio	task-narratives/Narrative7Situation4.mp3
 326.813	2.484	rating_feeling	796	605	Conflict-with-a-god	park	Audio	n/a
 327.48	1.818	feeling_mouse_trajectory	796	605	Conflict-with-a-god	park	Audio	n/a

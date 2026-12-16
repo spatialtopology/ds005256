@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 16.231	3.985	rating_feeling	1070	539	Supplication	hospital	Text	n/a
 17.264	2.952	feeling_mouse_trajectory	1070	539	Supplication	hospital	Text	n/a
 20.329	0.027	rating_expectation	960	707	Supplication	hospital	Text	n/a
-20.395	-0.04	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
+20.395	n/a	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
 26.396	14.412	narrative_presentation	n/a	n/a	Madness	hospital	Text	task-narratives/Narrative1Situation2.txt
 40.808	2.767	rating_feeling	838	536	Madness	hospital	Text	n/a
 42.858	0.717	feeling_mouse_trajectory	838	536	Madness	hospital	Text	n/a
@@ -18,7 +18,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 100.194	3.985	rating_feeling	682	477	Recovery-of-a-lost-one	town	Text	n/a
 100.944	3.235	feeling_mouse_trajectory	682	477	Recovery-of-a-lost-one	town	Text	n/a
 104.211	0.017	rating_expectation	960	707	Recovery-of-a-lost-one	town	Text	n/a
-104.378	-0.15	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
+104.378	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
 111.295	11.058	narrative_presentation	n/a	n/a	Slaying-of-kin-unrecognized	town	Text	task-narratives/Narrative1Situation5.txt
 122.353	2.406	rating_feeling	746	594	Slaying-of-kin-unrecognized	town	Text	n/a
 122.87	1.889	feeling_mouse_trajectory	746	594	Slaying-of-kin-unrecognized	town	Text	n/a

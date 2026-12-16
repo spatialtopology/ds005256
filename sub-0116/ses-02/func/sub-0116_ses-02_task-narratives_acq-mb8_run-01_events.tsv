@@ -23,7 +23,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 117.662	3.985	rating_feeling	862	490	Supplication	city	Audio	n/a
 118.962	2.685	feeling_mouse_trajectory	862	490	Supplication	city	Audio	n/a
 121.696	0.017	rating_expectation	960	707	Supplication	city	Audio	n/a
-121.746	-0.033	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
+121.746	n/a	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
 127.798	5.927	narrative_presentation	n/a	n/a	Rivalry-of-kin	city	Audio	task-narratives/Narrative8Situation6.mp3
 133.724	3.15	rating_feeling	952	544	Rivalry-of-kin	city	Audio	n/a
 134.441	2.433	feeling_mouse_trajectory	952	544	Rivalry-of-kin	city	Audio	n/a
@@ -38,7 +38,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 177.871	3.985	rating_feeling	883	529	Rivalry-of-superior-versus-inferior	beach	Audio	n/a
 179.238	2.618	feeling_mouse_trajectory	883	529	Rivalry-of-superior-versus-inferior	beach	Audio	n/a
 181.899	0.028	rating_expectation	960	707	Rivalry-of-superior-versus-inferior	beach	Audio	n/a
-181.949	-0.022	expectation_mouse_trajectory	960	707	Rivalry-of-superior-versus-inferior	beach	Audio	n/a
+181.949	n/a	expectation_mouse_trajectory	960	707	Rivalry-of-superior-versus-inferior	beach	Audio	n/a
 188.953	10.062	narrative_presentation	n/a	n/a	Slaying-of-kin-unrecognized	beach	Audio	task-narratives/Narrative8Situation9.mp3
 199.015	3.85	rating_feeling	916	571	Slaying-of-kin-unrecognized	beach	Audio	n/a
 199.815	3.05	feeling_mouse_trajectory	916	571	Slaying-of-kin-unrecognized	beach	Audio	n/a
@@ -58,7 +58,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 303.805	3.733	rating_feeling	687	527	Pursuit	prison	Audio	n/a
 304.788	2.75	feeling_mouse_trajectory	687	527	Pursuit	prison	Audio	n/a
 307.829	0.067	rating_expectation	960	707	Pursuit	prison	Audio	n/a
-307.929	-0.033	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
+307.929	n/a	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
 314.884	11.427	narrative_presentation	n/a	n/a	Conflict-with-a-god	park	Audio	task-narratives/Narrative7Situation4.mp3
 326.312	2.457	rating_feeling	1054	527	Conflict-with-a-god	park	Audio	n/a
 326.378	2.39	feeling_mouse_trajectory	1054	527	Conflict-with-a-god	park	Audio	n/a

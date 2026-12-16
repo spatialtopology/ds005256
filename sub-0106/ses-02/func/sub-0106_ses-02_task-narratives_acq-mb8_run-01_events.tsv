@@ -58,7 +58,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 304.309	3.985	rating_feeling	1012	513	Pursuit	prison	Audio	n/a
 305.092	3.202	feeling_mouse_trajectory	1012	513	Pursuit	prison	Audio	n/a
 308.335	0.026	rating_expectation	960	707	Pursuit	prison	Audio	n/a
-308.385	-0.024	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
+308.385	n/a	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
 315.39	11.48	narrative_presentation	n/a	n/a	Conflict-with-a-god	park	Audio	task-narratives/Narrative7Situation4.mp3
 326.87	1.786	rating_feeling	733	557	Conflict-with-a-god	park	Audio	n/a
 327.32	1.336	feeling_mouse_trajectory	733	557	Conflict-with-a-god	park	Audio	n/a
@@ -87,4 +87,4 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 434.511	3.9	rating_feeling	867	541	Ambition	hospital	Audio	n/a
 434.994	3.417	feeling_mouse_trajectory	867	541	Ambition	hospital	Audio	n/a
 438.533	0.394	rating_expectation	960	707	Ambition	hospital	Audio	n/a
-438.95	-0.022	expectation_mouse_trajectory	960	707	Ambition	hospital	Audio	n/a
+438.95	n/a	expectation_mouse_trajectory	960	707	Ambition	hospital	Audio	n/a

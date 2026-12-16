@@ -28,7 +28,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 134.086	3.973	rating_feeling	862	541	Rivalry-of-kin	city	Audio	n/a
 135.436	2.623	feeling_mouse_trajectory	862	541	Rivalry-of-kin	city	Audio	n/a
 138.112	0.017	rating_expectation	960	707	Rivalry-of-kin	city	Audio	n/a
-138.179	-0.05	expectation_mouse_trajectory	960	707	Rivalry-of-kin	city	Audio	n/a
+138.179	n/a	expectation_mouse_trajectory	960	707	Rivalry-of-kin	city	Audio	n/a
 145.198	10.775	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	beach	Audio	task-narratives/Narrative8Situation7.mp3
 155.972	2.451	rating_feeling	800	484	Recovery-of-a-lost-one	beach	Audio	n/a
 156.622	1.801	feeling_mouse_trajectory	800	484	Recovery-of-a-lost-one	beach	Audio	n/a
@@ -48,7 +48,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 263.929	3.975	rating_feeling	780	584	Deliverance	prison	Audio	n/a
 264.796	3.108	feeling_mouse_trajectory	780	584	Deliverance	prison	Audio	n/a
 267.962	0.017	rating_expectation	960	707	Deliverance	prison	Audio	n/a
-268.145	-0.167	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
+268.145	n/a	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
 275.043	5.944	narrative_presentation	n/a	n/a	Adultery	prison	Audio	task-narratives/Narrative7Situation2.mp3
 280.987	3.802	rating_feeling	858	528	Adultery	prison	Audio	n/a
 281.887	2.902	feeling_mouse_trajectory	858	528	Adultery	prison	Audio	n/a

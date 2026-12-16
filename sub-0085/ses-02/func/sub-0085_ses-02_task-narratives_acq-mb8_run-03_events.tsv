@@ -35,7 +35,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 249.091	3.7	rating_feeling	902.0	490.0	All-sacrificed-for-passion	forest	Text	n/a
 249.941	2.85	feeling_mouse_trajectory	902.0	490.0	All-sacrificed-for-passion	forest	Text	n/a
 253.109	0.126	rating_expectation	960.0	707.0	All-sacrificed-for-passion	forest	Text	n/a
-253.259	-0.024	expectation_mouse_trajectory	960.0	707.0	All-sacrificed-for-passion	forest	Text	n/a
+253.259	n/a	expectation_mouse_trajectory	960.0	707.0	All-sacrificed-for-passion	forest	Text	n/a
 258.176	27.48	narrative_presentation	n/a	n/a	Discovery-of-dishonour-of-loved-one	forest	Text	task-narratives/Narrative3Situation9.txt
 285.656	2.918	rating_feeling	920.0	441.0	Discovery-of-dishonour-of-loved-one	forest	Text	n/a
 286.073	2.501	feeling_mouse_trajectory	920.0	441.0	Discovery-of-dishonour-of-loved-one	forest	Text	n/a
@@ -50,7 +50,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 356.066	3.05	rating_feeling	955.0	423.0	Adultery	swamp	Text	n/a
 356.816	2.3	feeling_mouse_trajectory	955.0	423.0	Adultery	swamp	Text	n/a
 360.085	0.019	rating_expectation	960.0	707.0	Adultery	swamp	Text	n/a
-360.135	-0.031	expectation_mouse_trajectory	960.0	707.0	Adultery	swamp	Text	n/a
+360.135	n/a	expectation_mouse_trajectory	960.0	707.0	Adultery	swamp	Text	n/a
 366.149	21.111	narrative_presentation	n/a	n/a	Slaying-of-kin-unrecognized	swamp	Text	task-narratives/Narrative4Situation3.txt
 387.26	3.976	rating_feeling	826.0	409.0	Slaying-of-kin-unrecognized	swamp	Text	n/a
 387.96	3.276	feeling_mouse_trajectory	826.0	409.0	Slaying-of-kin-unrecognized	swamp	Text	n/a

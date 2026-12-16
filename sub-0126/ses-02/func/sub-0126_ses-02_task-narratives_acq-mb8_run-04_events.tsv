@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 33.941	3.974	rating_feeling	940.0	555.0	An-enemy-loved	forest	Text	n/a
 34.508	3.408	feeling_mouse_trajectory	940.0	555.0	An-enemy-loved	forest	Text	n/a
 38.063	0.017	rating_expectation	960.0	707.0	An-enemy-loved	forest	Text	n/a
-38.113	-0.033	expectation_mouse_trajectory	960.0	707.0	An-enemy-loved	forest	Text	n/a
+38.113	n/a	expectation_mouse_trajectory	960.0	707.0	An-enemy-loved	forest	Text	n/a
 44.158	36.184	narrative_presentation	n/a	n/a	Enmity-of-kin	forest	Text	task-narratives/Narrative2Situation2.txt
 80.342	3.9	rating_feeling	841.0	572.0	Enmity-of-kin	forest	Text	n/a
 81.642	2.6	feeling_mouse_trajectory	841.0	572.0	Enmity-of-kin	forest	Text	n/a
@@ -71,7 +71,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 420.646	1.583	rating_feeling	817.0	599.0	An-enemy-loved	town	Text	n/a
 421.896	0.333	feeling_mouse_trajectory	817.0	599.0	An-enemy-loved	town	Text	n/a
 424.663	0.017	rating_expectation	960.0	707.0	An-enemy-loved	town	Text	n/a
-424.729	-0.05	expectation_mouse_trajectory	960.0	707.0	An-enemy-loved	town	Text	n/a
+424.729	n/a	expectation_mouse_trajectory	960.0	707.0	An-enemy-loved	town	Text	n/a
 431.73	22.113	narrative_presentation	n/a	n/a	Fatal-imprudence	prison	Text	task-narratives/Narrative1Situation7.txt
 453.843	3.817	rating_feeling	954.0	471.0	Fatal-imprudence	prison	Text	n/a
 455.227	2.433	feeling_mouse_trajectory	954.0	471.0	Fatal-imprudence	prison	Text	n/a

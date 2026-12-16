@@ -273,7 +273,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 397.646	0.802	rating_mouse_trajectory	0.0	sex	disgust	female	African	old	n/a
 400.219	1.311	face	n/a	sex	fear	female	EA	young	task-faces/3Fear_Model1_1Female_2EA_1Young.mp4
 401.531	0.618	rating	0.466	sex	fear	female	EA	young	n/a
-402.197	-0.049	rating_mouse_trajectory	0.466	sex	fear	female	EA	young	n/a
+402.197	n/a	rating_mouse_trajectory	0.466	sex	fear	female	EA	young	n/a
 405.444	1.306	face	n/a	sex	fear	female	WC	old	task-faces/3Fear_Model5_1Female_1WC_2Old.mp4
 406.749	1.075	rating	0.3871	sex	fear	female	WC	old	n/a
 407.482	0.341	rating_mouse_trajectory	0.3871	sex	fear	female	WC	old	n/a

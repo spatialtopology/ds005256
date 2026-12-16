@@ -63,7 +63,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 379.696	2.423	rating_feeling	801	534	Loss-of-loved-one	swamp	Audio	n/a
 380.346	1.773	feeling_mouse_trajectory	801	534	Loss-of-loved-one	swamp	Audio	n/a
 383.728	0.188	rating_expectation	960	707	Loss-of-loved-one	swamp	Audio	n/a
-383.962	-0.045	expectation_mouse_trajectory	960	707	Loss-of-loved-one	swamp	Audio	n/a
+383.962	n/a	expectation_mouse_trajectory	960	707	Loss-of-loved-one	swamp	Audio	n/a
 389.798	7.311	narrative_presentation	n/a	n/a	An-enemy-loved	swamp	Audio	task-narratives/Narrative6Situation5.mp3
 397.109	2.068	rating_feeling	814	590	An-enemy-loved	swamp	Audio	n/a
 398.109	1.068	feeling_mouse_trajectory	814	590	An-enemy-loved	swamp	Audio	n/a
@@ -83,7 +83,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 472.756	3.867	rating_feeling	919	630	Falling-prey-to-misfortune	city	Audio	n/a
 473.889	2.733	feeling_mouse_trajectory	919	630	Falling-prey-to-misfortune	city	Audio	n/a
 476.778	0.237	rating_expectation	960	707	Falling-prey-to-misfortune	city	Audio	n/a
-477.045	-0.03	expectation_mouse_trajectory	960	707	Falling-prey-to-misfortune	city	Audio	n/a
+477.045	n/a	expectation_mouse_trajectory	960	707	Falling-prey-to-misfortune	city	Audio	n/a
 484.831	9.329	narrative_presentation	n/a	n/a	Madness	city	Audio	task-narratives/Narrative6Situation9.mp3
 494.16	1.734	rating_feeling	800	576	Madness	city	Audio	n/a
 494.693	1.201	feeling_mouse_trajectory	800	576	Madness	city	Audio	n/a

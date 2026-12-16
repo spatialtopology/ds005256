@@ -8,7 +8,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 40.802	3.967	rating_feeling	872	425	Madness	hospital	Text	n/a
 41.618	3.15	feeling_mouse_trajectory	872	425	Madness	hospital	Text	n/a
 44.826	0.367	rating_expectation	960	707	Madness	hospital	Text	n/a
-45.243	-0.05	expectation_mouse_trajectory	960	707	Madness	hospital	Text	n/a
+45.243	n/a	expectation_mouse_trajectory	960	707	Madness	hospital	Text	n/a
 49.901	20.778	narrative_presentation	n/a	n/a	Murderous-adultury	hospital	Text	task-narratives/Narrative1Situation3.txt
 70.679	3.985	rating_feeling	923	410	Murderous-adultury	hospital	Text	n/a
 71.446	3.218	feeling_mouse_trajectory	923	410	Murderous-adultury	hospital	Text	n/a
@@ -17,7 +17,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 100.195	3.717	rating_feeling	918	392	Recovery-of-a-lost-one	town	Text	n/a
 101.428	2.483	feeling_mouse_trajectory	918	392	Recovery-of-a-lost-one	town	Text	n/a
 104.226	0.153	rating_expectation	960	707	Recovery-of-a-lost-one	town	Text	n/a
-104.576	-0.197	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
+104.576	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	town	Text	n/a
 111.308	11.058	narrative_presentation	n/a	n/a	Slaying-of-kin-unrecognized	town	Text	task-narratives/Narrative1Situation5.txt
 122.366	2.818	rating_feeling	824	461	Slaying-of-kin-unrecognized	town	Text	n/a
 123.199	1.985	feeling_mouse_trajectory	824	461	Slaying-of-kin-unrecognized	town	Text	n/a
@@ -57,7 +57,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 363.761	3.15	rating_feeling	913	365	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
 364.928	1.983	feeling_mouse_trajectory	913	365	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
 367.793	0.021	rating_expectation	960	707	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
-367.86	-0.046	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
+367.86	n/a	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	forest	Text	n/a
 374.856	18.427	narrative_presentation	n/a	n/a	Murderous-adultury	town	Text	task-narratives/Narrative2Situation4.txt
 393.283	3.011	rating_feeling	917	367	Murderous-adultury	town	Text	n/a
 393.883	2.411	feeling_mouse_trajectory	917	367	Murderous-adultury	town	Text	n/a

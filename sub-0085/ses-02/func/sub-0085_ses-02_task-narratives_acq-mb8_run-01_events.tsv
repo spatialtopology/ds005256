@@ -12,7 +12,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 99.864	3.817	rating_feeling	920	557	Pursuit	prison	Audio	n/a
 101.031	2.65	feeling_mouse_trajectory	920	557	Pursuit	prison	Audio	n/a
 103.891	0.017	rating_expectation	960.0	707.0	Pursuit	prison	Audio	n/a
-104.374	-0.466	expectation_mouse_trajectory	960.0	707.0	Pursuit	prison	Audio	n/a
+104.374	n/a	expectation_mouse_trajectory	960.0	707.0	Pursuit	prison	Audio	n/a
 110.978	11.478	narrative_presentation	n/a	n/a	Conflict-with-a-god	park	Audio	task-narratives/Narrative7Situation4.mp3
 122.456	3.843	rating_feeling	1054	508	Conflict-with-a-god	park	Audio	n/a
 123.406	2.893	feeling_mouse_trajectory	1054	508	Conflict-with-a-god	park	Audio	n/a
@@ -49,7 +49,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 312.665	3.967	rating_feeling	827	511	Adultery	town	Audio	n/a
 314.698	1.933	feeling_mouse_trajectory	827	511	Adultery	town	Audio	n/a
 316.688	0.287	rating_expectation	960.0	707.0	Adultery	town	Audio	n/a
-317.005	-0.03	expectation_mouse_trajectory	960.0	707.0	Adultery	town	Audio	n/a
+317.005	n/a	expectation_mouse_trajectory	960.0	707.0	Adultery	town	Audio	n/a
 323.741	12.611	narrative_presentation	n/a	n/a	Obtaining	city	Audio	task-narratives/Narrative8Situation4.mp3
 336.352	2.318	rating_feeling	842	451	Obtaining	city	Audio	n/a
 336.702	1.968	feeling_mouse_trajectory	842	451	Obtaining	city	Audio	n/a

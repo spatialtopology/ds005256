@@ -48,7 +48,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 318.104	3.417	rating_feeling	760	518	Conflict-with-a-god	swamp	Text	n/a
 319.171	2.35	feeling_mouse_trajectory	760	518	Conflict-with-a-god	swamp	Text	n/a
 322.121	0.25	rating_expectation	960	707	Conflict-with-a-god	swamp	Text	n/a
-322.538	-0.166	expectation_mouse_trajectory	960	707	Conflict-with-a-god	swamp	Text	n/a
+322.538	n/a	expectation_mouse_trajectory	960	707	Conflict-with-a-god	swamp	Text	n/a
 331.189	24.799	narrative_presentation	n/a	n/a	Adultery	swamp	Text	task-narratives/Narrative4Situation2.txt
 355.988	2.752	rating_feeling	607	355	Adultery	swamp	Text	n/a
 356.721	2.019	feeling_mouse_trajectory	607	355	Adultery	swamp	Text	n/a
@@ -63,7 +63,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 417.408	2.35	rating_feeling	639	468	Fatal-imprudence	hospital	Text	n/a
 418.341	1.417	feeling_mouse_trajectory	639	468	Fatal-imprudence	hospital	Text	n/a
 421.425	0.061	rating_expectation	960	707	Fatal-imprudence	hospital	Text	n/a
-421.758	-0.272	expectation_mouse_trajectory	960	707	Fatal-imprudence	hospital	Text	n/a
+421.758	n/a	expectation_mouse_trajectory	960	707	Fatal-imprudence	hospital	Text	n/a
 426.491	25.796	narrative_presentation	n/a	n/a	Erroneous-judgement	hospital	Text	task-narratives/Narrative4Situation5.txt
 452.287	2.718	rating_feeling	834	580	Erroneous-judgement	hospital	Text	n/a
 453.121	1.885	feeling_mouse_trajectory	834	580	Erroneous-judgement	hospital	Text	n/a
@@ -83,7 +83,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 560.628	3.968	rating_feeling	639	446	Crimes-of-love	prison	Text	n/a
 561.494	3.102	feeling_mouse_trajectory	639	446	Crimes-of-love	prison	Text	n/a
 564.645	0.025	rating_expectation	960	707	Crimes-of-love	prison	Text	n/a
-564.712	-0.042	expectation_mouse_trajectory	960	707	Crimes-of-love	prison	Text	n/a
+564.712	n/a	expectation_mouse_trajectory	960	707	Crimes-of-love	prison	Text	n/a
 573.713	12.392	narrative_presentation	n/a	n/a	Abduction	prison	Text	task-narratives/Narrative4Situation9.txt
 586.105	2.368	rating_feeling	590	379	Abduction	prison	Text	n/a
 586.938	1.534	feeling_mouse_trajectory	590	379	Abduction	prison	Text	n/a

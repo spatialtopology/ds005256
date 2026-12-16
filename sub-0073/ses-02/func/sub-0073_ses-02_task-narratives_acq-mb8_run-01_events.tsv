@@ -13,7 +13,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 99.845	3.917	rating_feeling	1183	521	Pursuit	prison	Audio	n/a
 101.562	2.2	feeling_mouse_trajectory	1183	521	Pursuit	prison	Audio	n/a
 103.887	0.236	rating_expectation	960	707	Pursuit	prison	Audio	n/a
-104.153	-0.031	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
+104.153	n/a	expectation_mouse_trajectory	960	707	Pursuit	prison	Audio	n/a
 110.972	11.478	narrative_presentation	n/a	n/a	Conflict-with-a-god	park	Audio	task-narratives/Narrative7Situation4.mp3
 122.449	2.918	rating_feeling	884	627	Conflict-with-a-god	park	Audio	n/a
 123.916	1.451	feeling_mouse_trajectory	884	627	Conflict-with-a-god	park	Audio	n/a
@@ -33,7 +33,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 193.196	3.97	rating_feeling	827	577	Involuntary-crimes-of-love	hospital	Audio	n/a
 195.229	1.936	feeling_mouse_trajectory	827	577	Involuntary-crimes-of-love	hospital	Audio	n/a
 197.219	0.018	rating_expectation	960	707	Involuntary-crimes-of-love	hospital	Audio	n/a
-197.285	-0.049	expectation_mouse_trajectory	960	707	Involuntary-crimes-of-love	hospital	Audio	n/a
+197.285	n/a	expectation_mouse_trajectory	960	707	Involuntary-crimes-of-love	hospital	Audio	n/a
 203.272	8.777	narrative_presentation	n/a	n/a	An-enemy-loved	hospital	Audio	task-narratives/Narrative7Situation8.mp3
 212.049	2.518	rating_feeling	705	504	An-enemy-loved	hospital	Audio	n/a
 212.715	1.851	feeling_mouse_trajectory	705	504	An-enemy-loved	hospital	Audio	n/a
@@ -68,7 +68,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 353.054	3.9	rating_feeling	955	358	Supplication	city	Audio	n/a
 354.071	2.883	feeling_mouse_trajectory	955	358	Supplication	city	Audio	n/a
 357.085	0.217	rating_expectation	960	707	Supplication	city	Audio	n/a
-357.335	-0.033	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
+357.335	n/a	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
 363.148	5.978	narrative_presentation	n/a	n/a	Rivalry-of-kin	city	Audio	task-narratives/Narrative8Situation6.mp3
 369.126	2.187	rating_feeling	1131	572	Rivalry-of-kin	city	Audio	n/a
 369.709	1.604	feeling_mouse_trajectory	1131	572	Rivalry-of-kin	city	Audio	n/a
@@ -88,4 +88,4 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 434.565	3.985	rating_feeling	1186	443	Slaying-of-kin-unrecognized	beach	Audio	n/a
 435.065	3.485	feeling_mouse_trajectory	1186	443	Slaying-of-kin-unrecognized	beach	Audio	n/a
 438.591	0.028	rating_expectation	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
-438.658	-0.039	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
+438.658	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a

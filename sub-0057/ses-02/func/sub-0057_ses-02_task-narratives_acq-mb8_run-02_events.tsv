@@ -28,7 +28,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 157.105	2.126	rating_feeling	906.0	610.0	Adultery	park	Audio	n/a
 157.772	1.46	feeling_mouse_trajectory	906.0	610.0	Adultery	park	Audio	n/a
 161.132	0.441	rating_expectation	960.0	707.0	Adultery	park	Audio	n/a
-161.599	-0.025	expectation_mouse_trajectory	960.0	707.0	Adultery	park	Audio	n/a
+161.599	n/a	expectation_mouse_trajectory	960.0	707.0	Adultery	park	Audio	n/a
 169.204	20.815	narrative_presentation	n/a	n/a	Revolt	beach	Audio	task-narratives/Narrative5Situation7.mp3
 190.019	n/a	rating_feeling	n/a	n/a	Revolt	beach	Audio	n/a
 194.044	n/a	rating_expectation	n/a	n/a	Revolt	beach	Audio	n/a
@@ -41,7 +41,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 257.416	3.833	rating_feeling	925.0	549.0	Mistaken-jealousy	beach	Audio	n/a
 258.432	2.817	feeling_mouse_trajectory	925.0	549.0	Mistaken-jealousy	beach	Audio	n/a
 261.44	0.087	rating_expectation	960.0	707.0	Mistaken-jealousy	beach	Audio	n/a
-261.557	-0.029	expectation_mouse_trajectory	960.0	707.0	Mistaken-jealousy	beach	Audio	n/a
+261.557	n/a	expectation_mouse_trajectory	960.0	707.0	Mistaken-jealousy	beach	Audio	n/a
 267.509	26.001	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	town	Audio	task-narratives/Narrative6Situation1.mp3
 293.51	3.933	rating_feeling	945.0	707.0	Recovery-of-a-lost-one	town	Audio	n/a
 297.277	0.167	feeling_mouse_trajectory	945.0	707.0	Recovery-of-a-lost-one	town	Audio	n/a

@@ -26,7 +26,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 180.334	3.567	rating_feeling	1050.0	551.0	Remorse	city	Text	n/a
 181.034	2.867	feeling_mouse_trajectory	1050.0	551.0	Remorse	city	Text	n/a
 184.349	0.017	rating_expectation	960.0	707.0	Remorse	city	Text	n/a
-184.615	-0.249	expectation_mouse_trajectory	960.0	707.0	Remorse	city	Text	n/a
+184.615	n/a	expectation_mouse_trajectory	960.0	707.0	Remorse	city	Text	n/a
 192.416	36.852	narrative_presentation	n/a	n/a	Loss-of-loved-one	forest	Text	task-narratives/Narrative3Situation7.txt
 229.267	2.251	rating_feeling	567.0	407.0	Loss-of-loved-one	forest	Text	n/a
 229.834	1.684	feeling_mouse_trajectory	567.0	407.0	Loss-of-loved-one	forest	Text	n/a
@@ -45,7 +45,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 318.184	3.05	rating_feeling	721.0	494.0	Conflict-with-a-god	swamp	Text	n/a
 320.717	0.517	feeling_mouse_trajectory	721.0	494.0	Conflict-with-a-god	swamp	Text	n/a
 322.2	0.084	rating_expectation	960.0	707.0	Conflict-with-a-god	swamp	Text	n/a
-322.333	-0.05	expectation_mouse_trajectory	960.0	707.0	Conflict-with-a-god	swamp	Text	n/a
+322.333	n/a	expectation_mouse_trajectory	960.0	707.0	Conflict-with-a-god	swamp	Text	n/a
 331.268	24.799	narrative_presentation	n/a	n/a	Adultery	swamp	Text	task-narratives/Narrative4Situation2.txt
 356.067	1.85	rating_feeling	680.0	485.0	Adultery	swamp	Text	n/a
 356.65	1.267	feeling_mouse_trajectory	680.0	485.0	Adultery	swamp	Text	n/a
@@ -63,7 +63,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 452.35	3.985	rating_feeling	705.0	517.0	Erroneous-judgement	hospital	Text	n/a
 453.067	3.268	feeling_mouse_trajectory	705.0	517.0	Erroneous-judgement	hospital	Text	n/a
 456.367	0.017	rating_expectation	960.0	707.0	Erroneous-judgement	hospital	Text	n/a
-456.417	-0.033	expectation_mouse_trajectory	960.0	707.0	Erroneous-judgement	hospital	Text	n/a
+456.417	n/a	expectation_mouse_trajectory	960.0	707.0	Erroneous-judgement	hospital	Text	n/a
 461.433	23.444	narrative_presentation	n/a	n/a	Necessity-of-sacrificing-loved-ones	hospital	Text	task-narratives/Narrative4Situation6.txt
 484.877	n/a	rating_feeling	n/a	n/a	Necessity-of-sacrificing-loved-ones	hospital	Text	n/a
 488.899	n/a	rating_expectation	n/a	n/a	Necessity-of-sacrificing-loved-ones	hospital	Text	n/a

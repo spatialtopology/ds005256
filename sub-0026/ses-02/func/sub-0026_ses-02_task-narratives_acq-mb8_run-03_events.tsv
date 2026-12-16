@@ -23,7 +23,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 161.535	3.99	rating_feeling	666	383	Erroneous-judgement	hospital	Text	n/a
 162.985	2.54	feeling_mouse_trajectory	666	383	Erroneous-judgement	hospital	Text	n/a
 165.554	0.022	rating_expectation	960	707	Erroneous-judgement	hospital	Text	n/a
-165.62	-0.045	expectation_mouse_trajectory	960	707	Erroneous-judgement	hospital	Text	n/a
+165.62	n/a	expectation_mouse_trajectory	960	707	Erroneous-judgement	hospital	Text	n/a
 170.648	23.445	narrative_presentation	n/a	n/a	Necessity-of-sacrificing-loved-ones	hospital	Text	task-narratives/Narrative4Situation6.txt
 194.093	3.028	rating_feeling	756	440	Necessity-of-sacrificing-loved-ones	hospital	Text	n/a
 194.21	2.911	feeling_mouse_trajectory	756	440	Necessity-of-sacrificing-loved-ones	hospital	Text	n/a

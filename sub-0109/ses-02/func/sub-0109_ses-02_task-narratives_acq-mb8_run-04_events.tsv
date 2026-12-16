@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 16.217	3.985	rating_feeling	1001	567	Supplication	hospital	Text	n/a
 17.7	2.502	feeling_mouse_trajectory	1001	567	Supplication	hospital	Text	n/a
 20.281	0.017	rating_expectation	960	707	Supplication	hospital	Text	n/a
-20.331	-0.033	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
+20.331	n/a	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
 26.348	14.409	narrative_presentation	n/a	n/a	Madness	hospital	Text	task-narratives/Narrative1Situation2.txt
 40.757	2.042	rating_feeling	696	526	Madness	hospital	Text	n/a
 41.69	1.109	feeling_mouse_trajectory	696	526	Madness	hospital	Text	n/a
@@ -82,7 +82,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 494.226	3.973	rating_feeling	1022	571	Discovery-of-dishonour-of-loved-one	hospital	Text	n/a
 495.776	2.423	feeling_mouse_trajectory	1022	571	Discovery-of-dishonour-of-loved-one	hospital	Text	n/a
 498.248	0.022	rating_expectation	960	707	Discovery-of-dishonour-of-loved-one	hospital	Text	n/a
-498.298	-0.028	expectation_mouse_trajectory	960	707	Discovery-of-dishonour-of-loved-one	hospital	Text	n/a
+498.298	n/a	expectation_mouse_trajectory	960	707	Discovery-of-dishonour-of-loved-one	hospital	Text	n/a
 505.343	15.409	narrative_presentation	n/a	n/a	Self-sacrifice-for-an-ideal	hospital	Text	task-narratives/Narrative2Situation9.txt
 520.753	2.535	rating_feeling	1273	476	Self-sacrifice-for-an-ideal	hospital	Text	n/a
 521.12	2.168	feeling_mouse_trajectory	1273	476	Self-sacrifice-for-an-ideal	hospital	Text	n/a

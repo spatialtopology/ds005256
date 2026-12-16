@@ -36,7 +36,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 52.528	0.167	rating_mouse_trajectory	0.5024	intensity	happy	female	WC	young	n/a
 54.774	1.306	face	n/a	intensity	happy	male	African	young	task-faces/1Happy_Model5_2Male_3African_1Young.mp4
 56.08	1.683	rating	0.464	intensity	happy	male	African	young	n/a
-57.78	-0.017	rating_mouse_trajectory	0.464	intensity	happy	male	African	young	n/a
+57.763	0	rating_mouse_trajectory	0.464	intensity	happy	male	African	young	n/a
 59.005	1.327	face	n/a	intensity	sad	female	African	old	task-faces/6Sad_Model4_1Female_3African_2Old.mp4
 60.331	1.35	rating	0.3467	intensity	sad	female	African	old	n/a
 60.581	1.1	rating_mouse_trajectory	0.3467	intensity	sad	female	African	old	n/a
@@ -135,7 +135,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 223.125	n/a	rating	n/a	intensity	happy	female	WC	old	n/a
 226.053	1.307	face	n/a	intensity	disgust	female	African	old	task-faces/4Disgust_Model3_1Female_3African_2Old.mp4
 227.36	1.383	rating	0.46	intensity	disgust	female	African	old	n/a
-228.76	-0.017	rating_mouse_trajectory	0.46	intensity	disgust	female	African	old	n/a
+228.743	0	rating_mouse_trajectory	0.46	intensity	disgust	female	African	old	n/a
 230.285	1.31	face	n/a	intensity	sad	male	EA	young	task-faces/6Sad_Model4_2Male_2EA_1Young.mp4
 231.595	1.367	rating	0.3689	intensity	sad	male	EA	young	n/a
 231.645	1.317	rating_mouse_trajectory	0.3689	intensity	sad	male	EA	young	n/a

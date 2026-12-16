@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 23.156	3.483	rating_feeling	901	551	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
 24.739	1.9	feeling_mouse_trajectory	901	551	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
 27.198	0.334	rating_expectation	960	707	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
-27.581	-0.05	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
+27.581	n/a	expectation_mouse_trajectory	960	707	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
 34.387	8.776	narrative_presentation	n/a	n/a	Abduction	town	Audio	task-narratives/Narrative8Situation2.mp3
 43.163	1.384	rating_feeling	696	411	Abduction	town	Audio	n/a
 43.596	0.951	feeling_mouse_trajectory	696	411	Abduction	town	Audio	n/a
@@ -43,12 +43,12 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 199.372	2.933	rating_feeling	964	475	Slaying-of-kin-unrecognized	beach	Audio	n/a
 200.022	2.283	feeling_mouse_trajectory	964	475	Slaying-of-kin-unrecognized	beach	Audio	n/a
 203.396	0.05	rating_expectation	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
-203.496	-0.05	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
+203.496	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
 209.468	54.288	narrative_presentation	n/a	n/a	Deliverance	prison	Audio	task-narratives/Narrative7Situation1.mp3
 263.755	3.968	rating_feeling	732	430	Deliverance	prison	Audio	n/a
 264.389	3.335	feeling_mouse_trajectory	732	430	Deliverance	prison	Audio	n/a
 267.787	0.026	rating_expectation	960	707	Deliverance	prison	Audio	n/a
-267.987	-0.174	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
+267.987	n/a	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
 274.859	5.947	narrative_presentation	n/a	n/a	Adultery	prison	Audio	task-narratives/Narrative7Situation2.mp3
 280.806	1.955	rating_feeling	893	604	Adultery	prison	Audio	n/a
 281.589	1.171	feeling_mouse_trajectory	893	604	Adultery	prison	Audio	n/a

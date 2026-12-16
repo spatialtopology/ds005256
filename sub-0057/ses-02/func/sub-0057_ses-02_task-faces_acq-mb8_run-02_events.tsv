@@ -75,7 +75,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 132.964	0.85	rating_mouse_trajectory	0.1282	sex	surprise	male	EA	young	n/a
 134.453	2.046	face	n/a	sex	pleasure	male	EA	old	task-faces/8Pleasure_Model5_2Male_2EA_2Old.mp4
 136.499	0.05	rating	0.462	sex	pleasure	male	EA	old	n/a
-136.566	-0.017	rating_mouse_trajectory	0.462	sex	pleasure	male	EA	old	n/a
+136.549	0	rating_mouse_trajectory	0.462	sex	pleasure	male	EA	old	n/a
 138.422	1.312	face	n/a	sex	happy	male	African	young	task-faces/1Happy_Model1_2Male_3African_1Young.mp4
 139.734	n/a	rating	n/a	sex	happy	male	African	young	n/a
 142.642	1.31	face	n/a	sex	fear	male	EA	old	task-faces/3Fear_Model4_2Male_2EA_2Old.mp4
@@ -141,7 +141,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 276.401	n/a	rating	n/a	sex	pain	female	WC	old	n/a
 279.325	1.311	face	n/a	sex	happy	male	EA	young	task-faces/1Happy_Model1_2Male_2EA_1Young.mp4
 280.636	0.317	rating	0.462	sex	happy	male	EA	young	n/a
-280.97	-0.017	rating_mouse_trajectory	0.462	sex	happy	male	EA	young	n/a
+280.953	0	rating_mouse_trajectory	0.462	sex	happy	male	EA	young	n/a
 282.54	1.298	face	n/a	sex	surprise	female	WC	old	task-faces/2Surprise_Model2_1Female_1WC_2Old.mp4
 283.837	n/a	rating	n/a	sex	surprise	female	WC	old	n/a
 286.76	1.313	face	n/a	sex	anger	female	African	old	task-faces/5Anger_Model2_1Female_3African_2Old.mp4
@@ -151,7 +151,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 294.691	0.133	rating_mouse_trajectory	0.462	sex	pain	female	African	young	n/a
 294.958	1.301	face	n/a	sex	sad	female	EA	old	task-faces/6Sad_Model3_1Female_2EA_2Old.mp4
 296.259	1.733	rating	0.464	sex	sad	female	EA	old	n/a
-298.009	-0.017	rating_mouse_trajectory	0.464	sex	sad	female	EA	old	n/a
+297.992	0	rating_mouse_trajectory	0.464	sex	sad	female	EA	old	n/a
 300.176	1.318	face	n/a	sex	fear	female	EA	old	task-faces/3Fear_Model4_1Female_2EA_2Old.mp4
 301.494	n/a	rating	n/a	sex	fear	female	EA	old	n/a
 304.418	2.045	face	n/a	sex	pleasure	male	African	old	task-faces/8Pleasure_Model3_2Male_3African_2Old.mp4
@@ -210,7 +210,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 407.317	1.787	rating_mouse_trajectory	0.46	sex	sad	female	WC	young	n/a
 410.157	1.311	face	n/a	sex	anger	male	EA	old	task-faces/5Anger_Model2_2Male_2EA_2Old.mp4
 411.468	0.15	rating	0.462	sex	anger	male	EA	old	n/a
-411.635	-0.017	rating_mouse_trajectory	0.462	sex	anger	male	EA	old	n/a
+411.618	0	rating_mouse_trajectory	0.462	sex	anger	male	EA	old	n/a
 413.373	1.313	face	n/a	sex	sad	female	EA	young	task-faces/6Sad_Model2_1Female_2EA_1Young.mp4
 414.686	n/a	rating	n/a	sex	sad	female	EA	young	n/a
 416.59	1.314	face	n/a	sex	surprise	male	WC	young	task-faces/2Surprise_Model5_2Male_1WC_1Young.mp4

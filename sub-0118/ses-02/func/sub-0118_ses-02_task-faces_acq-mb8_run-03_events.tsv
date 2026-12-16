@@ -34,7 +34,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 46.618	0.733	rating_mouse_trajectory	0.5975	intensity	happy	female	EA	young	n/a
 48.459	2.061	face	n/a	intensity	pain	male	African	young	task-faces/7Pain_Model4_2Male_3African_1Young.mp4
 50.519	1.867	rating	0.4559	intensity	pain	male	African	young	n/a
-52.403	-0.017	rating_mouse_trajectory	0.4559	intensity	pain	male	African	young	n/a
+52.386	0	rating_mouse_trajectory	0.4559	intensity	pain	male	African	young	n/a
 54.425	1.313	face	n/a	intensity	anger	male	EA	young	task-faces/5Anger_Model3_2Male_2EA_1Young.mp4
 55.738	1.05	rating	0.288	intensity	anger	male	EA	young	n/a
 56.521	0.267	rating_mouse_trajectory	0.288	intensity	anger	male	EA	young	n/a
@@ -96,7 +96,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 134.667	1.5	rating_mouse_trajectory	0.6076	intensity	happy	male	African	old	n/a
 136.223	2.046	face	n/a	intensity	pleasure	male	African	young	task-faces/8Pleasure_Model2_2Male_3African_1Young.mp4
 138.269	1.3	rating	0.462	intensity	pleasure	male	African	young	n/a
-139.585	-0.017	rating_mouse_trajectory	0.462	intensity	pleasure	male	African	young	n/a
+139.569	0	rating_mouse_trajectory	0.462	intensity	pleasure	male	African	young	n/a
 141.175	1.312	face	n/a	intensity	anger	female	WC	old	task-faces/5Anger_Model1_1Female_1WC_2Old.mp4
 142.487	0.567	rating	0.2233	intensity	anger	female	WC	old	n/a
 142.97	0.083	rating_mouse_trajectory	0.2233	intensity	anger	female	WC	old	n/a
@@ -144,7 +144,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 204.777	0.283	rating_mouse_trajectory	0.2698	intensity	surprise	male	WC	old	n/a
 207.36	2.052	face	n/a	intensity	pain	male	WC	young	task-faces/7Pain_Model5_2Male_1WC_1Young.mp4
 209.412	0.317	rating	0.468	intensity	pain	male	WC	young	n/a
-209.745	-0.017	rating_mouse_trajectory	0.468	intensity	pain	male	WC	young	n/a
+209.729	0	rating_mouse_trajectory	0.468	intensity	pain	male	WC	young	n/a
 212.343	1.304	face	n/a	intensity	disgust	female	WC	old	task-faces/4Disgust_Model2_1Female_1WC_2Old.mp4
 213.647	1.65	rating	0.2435	intensity	disgust	female	WC	old	n/a
 213.714	1.583	rating_mouse_trajectory	0.2435	intensity	disgust	female	WC	old	n/a

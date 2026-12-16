@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 16.223	3.985	rating_feeling	1055	477	Supplication	hospital	Text	n/a
 17.473	2.735	feeling_mouse_trajectory	1055	477	Supplication	hospital	Text	n/a
 20.288	0.025	rating_expectation	960	707	Supplication	hospital	Text	n/a
-20.355	-0.042	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
+20.355	n/a	expectation_mouse_trajectory	960	707	Supplication	hospital	Text	n/a
 26.355	14.409	narrative_presentation	n/a	n/a	Madness	hospital	Text	task-narratives/Narrative1Situation2.txt
 40.764	2.785	rating_feeling	817	523	Madness	hospital	Text	n/a
 42.231	1.318	feeling_mouse_trajectory	817	523	Madness	hospital	Text	n/a

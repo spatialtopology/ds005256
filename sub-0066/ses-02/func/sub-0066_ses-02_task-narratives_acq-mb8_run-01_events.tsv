@@ -43,7 +43,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 199.405	3.067	rating_feeling	1077	602	Slaying-of-kin-unrecognized	beach	Audio	n/a
 200.005	2.467	feeling_mouse_trajectory	1077	602	Slaying-of-kin-unrecognized	beach	Audio	n/a
 203.43	0.135	rating_expectation	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
-203.613	-0.048	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
+203.613	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
 209.5	54.276	narrative_presentation	n/a	n/a	Deliverance	prison	Audio	task-narratives/Narrative7Situation1.mp3
 263.776	3.983	rating_feeling	974	562	Deliverance	prison	Audio	n/a
 264.643	3.117	feeling_mouse_trajectory	974	562	Deliverance	prison	Audio	n/a
@@ -73,7 +73,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 367.845	2.785	rating_feeling	955	589	Supplication	park	Audio	n/a
 368.812	1.818	feeling_mouse_trajectory	955	589	Supplication	park	Audio	n/a
 371.88	0.017	rating_expectation	960	707	Supplication	park	Audio	n/a
-371.93	-0.033	expectation_mouse_trajectory	960	707	Supplication	park	Audio	n/a
+371.93	n/a	expectation_mouse_trajectory	960	707	Supplication	park	Audio	n/a
 380.966	16.646	narrative_presentation	n/a	n/a	Involuntary-crimes-of-love	hospital	Audio	task-narratives/Narrative7Situation7.mp3
 397.613	3.085	rating_feeling	1030	660	Involuntary-crimes-of-love	hospital	Audio	n/a
 398.196	2.501	feeling_mouse_trajectory	1030	660	Involuntary-crimes-of-love	hospital	Audio	n/a

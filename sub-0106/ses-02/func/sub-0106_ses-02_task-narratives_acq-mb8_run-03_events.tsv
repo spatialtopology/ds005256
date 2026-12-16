@@ -33,7 +33,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 222.344	3.969	rating_feeling	702	569	Recovery-of-a-lost-one	prison	Text	n/a
 223.427	2.886	feeling_mouse_trajectory	702	569	Recovery-of-a-lost-one	prison	Text	n/a
 226.361	0.017	rating_expectation	960	707	Recovery-of-a-lost-one	prison	Text	n/a
-226.411	-0.033	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
+226.411	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
 231.427	38.534	narrative_presentation	n/a	n/a	Crimes-of-love	prison	Text	task-narratives/Narrative4Situation8.txt
 269.962	3.051	rating_feeling	622	502	Crimes-of-love	prison	Text	n/a
 270.728	2.285	feeling_mouse_trajectory	622	502	Crimes-of-love	prison	Text	n/a

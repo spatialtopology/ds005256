@@ -51,10 +51,10 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 95.834	n/a	rating	n/a	intensity	fear	female	EA	young	n/a
 98.756	1.313	face	n/a	intensity	surprise	male	EA	young	task-faces/2Surprise_Model2_2Male_2EA_1Young.mp4
 100.069	1.233	rating	0.462	intensity	surprise	male	EA	young	n/a
-101.319	-0.017	rating_mouse_trajectory	0.462	intensity	surprise	male	EA	young	n/a
+101.302	0	rating_mouse_trajectory	0.462	intensity	surprise	male	EA	young	n/a
 102.974	2.047	face	n/a	intensity	pleasure	female	African	young	task-faces/8Pleasure_Model5_1Female_3African_1Young.mp4
 105.021	0.383	rating	0.464	intensity	pleasure	female	African	young	n/a
-105.421	-0.017	rating_mouse_trajectory	0.464	intensity	pleasure	female	African	young	n/a
+105.404	0	rating_mouse_trajectory	0.464	intensity	pleasure	female	African	young	n/a
 107.941	2.049	face	n/a	intensity	pain	male	WC	old	task-faces/7Pain_Model1_2Male_1WC_2Old.mp4
 109.99	n/a	rating	n/a	intensity	pain	male	WC	old	n/a
 111.907	1.301	face	n/a	intensity	sad	male	EA	old	task-faces/6Sad_Model2_2Male_2EA_2Old.mp4
@@ -109,7 +109,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 208.577	n/a	rating	n/a	intensity	anger	female	WC	young	n/a
 211.492	1.304	face	n/a	intensity	fear	male	WC	young	task-faces/3Fear_Model5_2Male_1WC_1Young.mp4
 212.795	0.9	rating	0.462	intensity	fear	male	WC	young	n/a
-213.712	-0.017	rating_mouse_trajectory	0.462	intensity	fear	male	WC	young	n/a
+213.695	0	rating_mouse_trajectory	0.462	intensity	fear	male	WC	young	n/a
 215.708	2.039	face	n/a	intensity	pleasure	female	EA	old	task-faces/8Pleasure_Model3_1Female_2EA_2Old.mp4
 217.747	n/a	rating	n/a	intensity	pleasure	female	EA	old	n/a
 220.669	1.313	face	n/a	intensity	happy	female	WC	old	task-faces/1Happy_Model5_1Female_1WC_2Old.mp4
@@ -133,7 +133,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 253.711	0.117	rating_mouse_trajectory	0.4539	intensity	sad	female	EA	young	n/a
 255.225	1.304	face	n/a	intensity	anger	female	African	young	task-faces/5Anger_Model2_1Female_3African_1Young.mp4
 256.529	0.75	rating	0.464	intensity	anger	female	African	young	n/a
-257.295	-0.017	rating_mouse_trajectory	0.464	intensity	anger	female	African	young	n/a
+257.279	0	rating_mouse_trajectory	0.464	intensity	anger	female	African	young	n/a
 259.442	1.305	face	n/a	intensity	disgust	female	African	young	task-faces/4Disgust_Model4_1Female_3African_1Young.mp4
 260.747	n/a	rating	n/a	intensity	disgust	female	African	young	n/a
 263.669	1.313	face	n/a	intensity	anger	male	African	old	task-faces/5Anger_Model5_2Male_3African_2Old.mp4
@@ -185,7 +185,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 346.814	1.5	rating_mouse_trajectory	0.6036	intensity	surprise	male	African	young	n/a
 349.643	1.306	face	n/a	intensity	fear	male	WC	old	task-faces/3Fear_Model1_2Male_1WC_2Old.mp4
 350.949	0.9	rating	0.464	intensity	fear	male	WC	old	n/a
-351.866	-0.017	rating_mouse_trajectory	0.464	intensity	fear	male	WC	old	n/a
+351.849	0	rating_mouse_trajectory	0.464	intensity	fear	male	WC	old	n/a
 353.853	1.314	face	n/a	intensity	anger	female	EA	young	task-faces/5Anger_Model1_1Female_2EA_1Young.mp4
 355.167	n/a	rating	n/a	intensity	anger	female	EA	young	n/a
 359.089	1.314	face	n/a	intensity	surprise	male	African	old	task-faces/2Surprise_Model3_2Male_3African_2Old.mp4
@@ -200,7 +200,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 374.858	0.0	rating_mouse_trajectory	0.46	intensity	anger	female	EA	old	n/a
 376.429	2.047	face	n/a	intensity	pain	male	WC	young	task-faces/7Pain_Model5_2Male_1WC_1Young.mp4
 378.476	0.783	rating	0.464	intensity	pain	male	WC	young	n/a
-379.276	-0.017	rating_mouse_trajectory	0.464	intensity	pain	male	WC	young	n/a
+379.259	0	rating_mouse_trajectory	0.464	intensity	pain	male	WC	young	n/a
 381.394	1.317	face	n/a	intensity	disgust	female	EA	young	task-faces/4Disgust_Model5_1Female_2EA_1Young.mp4
 382.711	n/a	rating	n/a	intensity	disgust	female	EA	young	n/a
 387.627	1.32	face	n/a	intensity	disgust	male	African	old	task-faces/4Disgust_Model1_2Male_3African_2Old.mp4

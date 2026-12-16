@@ -112,7 +112,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 167.332	1.5	rating_mouse_trajectory	0.3972	sex	pleasure	female	EA	old	n/a
 169.873	1.311	face	n/a	sex	disgust	female	WC	old	task-faces/4Disgust_Model1_1Female_1WC_2Old.mp4
 171.184	0.019	rating	0.466	sex	disgust	female	WC	old	n/a
-171.25	-0.048	rating_mouse_trajectory	0.466	sex	disgust	female	WC	old	n/a
+171.25	n/a	rating_mouse_trajectory	0.466	sex	disgust	female	WC	old	n/a
 174.109	1.309	face	n/a	sex	anger	male	African	young	task-faces/5Anger_Model5_2Male_3African_1Young.mp4
 175.419	1.869	rating	0.2476	sex	anger	male	African	young	n/a
 175.486	1.802	rating_mouse_trajectory	0.2476	sex	anger	male	African	young	n/a
@@ -164,7 +164,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 244.213	1.659	rating_mouse_trajectory	0.0615	sex	pain	female	WC	old	n/a
 249.927	1.305	face	n/a	sex	anger	male	WC	old	task-faces/5Anger_Model4_2Male_1WC_2Old.mp4
 251.233	1.0	rating	0.464	sex	anger	male	WC	old	n/a
-252.249	-0.017	rating_mouse_trajectory	0.464	sex	anger	male	WC	old	n/a
+252.233	0	rating_mouse_trajectory	0.464	sex	anger	male	WC	old	n/a
 253.156	1.312	face	n/a	sex	anger	female	African	young	task-faces/5Anger_Model1_1Female_3African_1Young.mp4
 254.467	1.45	rating	0.2051	sex	anger	female	African	young	n/a
 255.201	0.717	rating_mouse_trajectory	0.2051	sex	anger	female	African	young	n/a
@@ -179,7 +179,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 267.422	1.133	rating_mouse_trajectory	0.2961	sex	fear	female	WC	old	n/a
 269.095	1.312	face	n/a	sex	happy	female	WC	young	task-faces/1Happy_Model5_1Female_1WC_1Young.mp4
 270.407	0.5	rating	0.462	sex	happy	female	WC	young	n/a
-270.924	-0.017	rating_mouse_trajectory	0.462	sex	happy	female	WC	young	n/a
+270.907	0	rating_mouse_trajectory	0.462	sex	happy	female	WC	young	n/a
 273.328	2.048	face	n/a	sex	pain	male	WC	young	task-faces/7Pain_Model4_2Male_1WC_1Young.mp4
 275.376	1.517	rating	0.4458	sex	pain	male	WC	young	n/a
 276.876	0.017	rating_mouse_trajectory	0.4458	sex	pain	male	WC	young	n/a

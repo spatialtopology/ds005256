@@ -68,7 +68,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 452.475	3.983	rating_feeling	943	660	Erroneous-judgement	hospital	Text	n/a
 453.392	3.067	feeling_mouse_trajectory	943	660	Erroneous-judgement	hospital	Text	n/a
 456.497	0.539	rating_expectation	960	707	Erroneous-judgement	hospital	Text	n/a
-457.064	-0.028	expectation_mouse_trajectory	960	707	Erroneous-judgement	hospital	Text	n/a
+457.064	n/a	expectation_mouse_trajectory	960	707	Erroneous-judgement	hospital	Text	n/a
 461.592	23.445	narrative_presentation	n/a	n/a	Necessity-of-sacrificing-loved-ones	hospital	Text	task-narratives/Narrative4Situation6.txt
 485.037	1.751	rating_feeling	764	587	Necessity-of-sacrificing-loved-ones	hospital	Text	n/a
 485.504	1.284	feeling_mouse_trajectory	764	587	Necessity-of-sacrificing-loved-ones	hospital	Text	n/a
@@ -78,7 +78,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 513.215	3.969	rating_feeling	1126	593	Recovery-of-a-lost-one	prison	Text	n/a
 513.949	3.235	feeling_mouse_trajectory	1126	593	Recovery-of-a-lost-one	prison	Text	n/a
 517.232	0.017	rating_expectation	960	707	Recovery-of-a-lost-one	prison	Text	n/a
-517.315	-0.066	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
+517.315	n/a	expectation_mouse_trajectory	960	707	Recovery-of-a-lost-one	prison	Text	n/a
 522.298	38.535	narrative_presentation	n/a	n/a	Crimes-of-love	prison	Text	task-narratives/Narrative4Situation8.txt
 560.833	2.034	rating_feeling	661	536	Crimes-of-love	prison	Text	n/a
 561.599	1.268	feeling_mouse_trajectory	661	536	Crimes-of-love	prison	Text	n/a

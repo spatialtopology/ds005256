@@ -3,7 +3,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 59.108	3.183	rating_feeling	721	534	Deliverance	prison	Audio	n/a
 60.492	1.8	feeling_mouse_trajectory	721	534	Deliverance	prison	Audio	n/a
 63.15	0.269	rating_expectation	960	707	Deliverance	prison	Audio	n/a
-63.516	-0.098	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
+63.516	n/a	expectation_mouse_trajectory	960	707	Deliverance	prison	Audio	n/a
 70.336	5.944	narrative_presentation	n/a	n/a	Adultery	prison	Audio	task-narratives/Narrative7Situation2.mp3
 76.28	3.168	rating_feeling	1141	568	Adultery	prison	Audio	n/a
 76.796	2.652	feeling_mouse_trajectory	1141	568	Adultery	prison	Audio	n/a
@@ -67,7 +67,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 353.033	3.985	rating_feeling	892	602	Supplication	city	Audio	n/a
 353.7	3.318	feeling_mouse_trajectory	892	602	Supplication	city	Audio	n/a
 357.057	0.026	rating_expectation	960	707	Supplication	city	Audio	n/a
-357.123	-0.041	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
+357.123	n/a	expectation_mouse_trajectory	960	707	Supplication	city	Audio	n/a
 363.128	5.982	narrative_presentation	n/a	n/a	Rivalry-of-kin	city	Audio	task-narratives/Narrative8Situation6.mp3
 369.11	1.155	rating_feeling	837	601	Rivalry-of-kin	city	Audio	n/a
 369.51	0.755	feeling_mouse_trajectory	837	601	Rivalry-of-kin	city	Audio	n/a

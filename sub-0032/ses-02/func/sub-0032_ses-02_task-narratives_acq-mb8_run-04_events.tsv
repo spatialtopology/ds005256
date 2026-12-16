@@ -32,7 +32,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 203.022	3.9	rating_feeling	710	407	Mistaken-jealousy	hospital	Text	n/a
 205.138	1.783	feeling_mouse_trajectory	710	407	Mistaken-jealousy	hospital	Text	n/a
 207.043	0.088	rating_expectation	960.0	707.0	Mistaken-jealousy	hospital	Text	n/a
-207.16	-0.029	expectation_mouse_trajectory	960.0	707.0	Mistaken-jealousy	hospital	Text	n/a
+207.16	n/a	expectation_mouse_trajectory	960.0	707.0	Mistaken-jealousy	hospital	Text	n/a
 214.106	18.094	narrative_presentation	n/a	n/a	Discovery-of-dishonour-of-loved-one	hospital	Text	task-narratives/Narrative2Situation8.txt
 232.2	1.968	rating_feeling	1107	590	Discovery-of-dishonour-of-loved-one	hospital	Text	n/a
 232.717	1.451	feeling_mouse_trajectory	1107	590	Discovery-of-dishonour-of-loved-one	hospital	Text	n/a
@@ -57,7 +57,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 334.538	3.99	rating_feeling	893	357	Murderous-adultury	hospital	Text	n/a
 335.354	3.174	feeling_mouse_trajectory	893	357	Murderous-adultury	hospital	Text	n/a
 338.56	0.022	rating_expectation	960.0	707.0	Murderous-adultury	hospital	Text	n/a
-338.61	-0.028	expectation_mouse_trajectory	960.0	707.0	Murderous-adultury	hospital	Text	n/a
+338.61	n/a	expectation_mouse_trajectory	960.0	707.0	Murderous-adultury	hospital	Text	n/a
 345.638	18.427	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	town	Text	task-narratives/Narrative1Situation4.txt
 364.065	3.135	rating_feeling	630	338	Recovery-of-a-lost-one	town	Text	n/a
 364.982	2.218	feeling_mouse_trajectory	630	338	Recovery-of-a-lost-one	town	Text	n/a

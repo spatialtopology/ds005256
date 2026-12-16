@@ -58,7 +58,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 391.292	3.983	rating_feeling	1025	499	Revolt	town	Text	n/a
 392.242	3.033	feeling_mouse_trajectory	1025	499	Revolt	town	Text	n/a
 395.318	0.017	rating_expectation	960	707	Revolt	town	Text	n/a
-395.368	-0.033	expectation_mouse_trajectory	960	707	Revolt	town	Text	n/a
+395.368	n/a	expectation_mouse_trajectory	960	707	Revolt	town	Text	n/a
 400.392	28.147	narrative_presentation	n/a	n/a	The-enigma	city	Text	task-narratives/Narrative3Situation4.txt
 428.54	3.568	rating_feeling	859	466	The-enigma	city	Text	n/a
 430.24	1.868	feeling_mouse_trajectory	859	466	The-enigma	city	Text	n/a

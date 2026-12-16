@@ -8,7 +8,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 43.213	3.183	rating_feeling	567	412	Abduction	town	Audio	n/a
 43.613	2.783	feeling_mouse_trajectory	567	412	Abduction	town	Audio	n/a
 47.242	0.026	rating_expectation	960	707	Abduction	town	Audio	n/a
-47.575	-0.307	expectation_mouse_trajectory	960	707	Abduction	town	Audio	n/a
+47.575	n/a	expectation_mouse_trajectory	960	707	Abduction	town	Audio	n/a
 55.314	22.148	narrative_presentation	n/a	n/a	Adultery	town	Audio	task-narratives/Narrative8Situation3.mp3
 77.462	3.085	rating_feeling	1095	512	Adultery	town	Audio	n/a
 77.862	2.685	feeling_mouse_trajectory	1095	512	Adultery	town	Audio	n/a
@@ -18,7 +18,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 101.178	3.989	rating_feeling	1186	485	Obtaining	city	Audio	n/a
 101.644	3.523	feeling_mouse_trajectory	1186	485	Obtaining	city	Audio	n/a
 105.2	0.021	rating_expectation	960	707	Obtaining	city	Audio	n/a
-105.25	-0.029	expectation_mouse_trajectory	960	707	Obtaining	city	Audio	n/a
+105.25	n/a	expectation_mouse_trajectory	960	707	Obtaining	city	Audio	n/a
 111.274	6.625	narrative_presentation	n/a	n/a	Supplication	city	Audio	task-narratives/Narrative8Situation5.mp3
 117.899	3.4	rating_feeling	1215	481	Supplication	city	Audio	n/a
 118.732	2.567	feeling_mouse_trajectory	1215	481	Supplication	city	Audio	n/a

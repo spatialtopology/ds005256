@@ -235,7 +235,7 @@ onset	duration	trial_type	response_value	rating_type	expression	sex	race	age	sti
 333.784	1.052	rating_mouse_trajectory	0.5752	age	anger	male	EA	young	n/a
 336.257	1.311	face	n/a	age	surprise	male	WC	young	task-faces/2Surprise_Model2_2Male_1WC_1Young.mp4
 337.568	0.326	rating	0.466	age	surprise	male	WC	young	n/a
-337.935	-0.041	rating_mouse_trajectory	0.466	age	surprise	male	WC	young	n/a
+337.935	n/a	rating_mouse_trajectory	0.466	age	surprise	male	WC	young	n/a
 341.484	1.303	face	n/a	age	anger	female	EA	old	task-faces/5Anger_Model2_1Female_2EA_2Old.mp4
 342.787	1.857	rating	0.82	age	anger	female	EA	old	n/a
 342.887	1.757	rating_mouse_trajectory	0.82	age	anger	female	EA	old	n/a

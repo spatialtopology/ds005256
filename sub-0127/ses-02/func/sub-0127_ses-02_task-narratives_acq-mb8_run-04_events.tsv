@@ -13,7 +13,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 70.639	3.985	rating_feeling	768	542	Murderous-adultury	hospital	Text	n/a
 71.289	3.335	feeling_mouse_trajectory	768	542	Murderous-adultury	hospital	Text	n/a
 74.656	0.017	rating_expectation	960	707	Murderous-adultury	hospital	Text	n/a
-74.756	-0.083	expectation_mouse_trajectory	960	707	Murderous-adultury	hospital	Text	n/a
+74.756	n/a	expectation_mouse_trajectory	960	707	Murderous-adultury	hospital	Text	n/a
 81.723	18.427	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	town	Text	task-narratives/Narrative1Situation4.txt
 100.15	2.217	rating_feeling	648	461	Recovery-of-a-lost-one	town	Text	n/a
 100.7	1.667	feeling_mouse_trajectory	648	461	Recovery-of-a-lost-one	town	Text	n/a
@@ -38,7 +38,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 211.191	3.667	rating_feeling	1142	579	Discovery-of-dishonour-of-loved-one	prison	Text	n/a
 212.174	2.683	feeling_mouse_trajectory	1142	579	Discovery-of-dishonour-of-loved-one	prison	Text	n/a
 215.208	0.3	rating_expectation	960	707	Discovery-of-dishonour-of-loved-one	prison	Text	n/a
-215.542	-0.033	expectation_mouse_trajectory	960	707	Discovery-of-dishonour-of-loved-one	prison	Text	n/a
+215.542	n/a	expectation_mouse_trajectory	960	707	Discovery-of-dishonour-of-loved-one	prison	Text	n/a
 227.278	29.48	narrative_presentation	n/a	n/a	Abduction	prison	Text	task-narratives/Narrative1Situation9.txt
 256.758	1.768	rating_feeling	591	411	Abduction	prison	Text	n/a
 257.191	1.334	feeling_mouse_trajectory	591	411	Abduction	prison	Text	n/a
@@ -48,7 +48,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 295.956	3.617	rating_feeling	766	559	An-enemy-loved	forest	Text	n/a
 296.789	2.783	feeling_mouse_trajectory	766	559	An-enemy-loved	forest	Text	n/a
 299.974	0.033	rating_expectation	960	707	An-enemy-loved	forest	Text	n/a
-300.04	-0.033	expectation_mouse_trajectory	960	707	An-enemy-loved	forest	Text	n/a
+300.04	n/a	expectation_mouse_trajectory	960	707	An-enemy-loved	forest	Text	n/a
 306.04	36.183	narrative_presentation	n/a	n/a	Enmity-of-kin	forest	Text	task-narratives/Narrative2Situation2.txt
 342.223	2.451	rating_feeling	707	478	Enmity-of-kin	forest	Text	n/a
 342.89	1.784	feeling_mouse_trajectory	707	478	Enmity-of-kin	forest	Text	n/a

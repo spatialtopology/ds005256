@@ -8,7 +8,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 76.266	3.968	rating_feeling	876	551	Adultery	prison	Audio	n/a
 77.45	2.785	feeling_mouse_trajectory	876	551	Adultery	prison	Audio	n/a
 80.292	0.026	rating_expectation	960	707	Adultery	prison	Audio	n/a
-80.492	-0.174	expectation_mouse_trajectory	960	707	Adultery	prison	Audio	n/a
+80.492	n/a	expectation_mouse_trajectory	960	707	Adultery	prison	Audio	n/a
 92.366	7.446	narrative_presentation	n/a	n/a	Pursuit	prison	Audio	task-narratives/Narrative7Situation3.mp3
 99.812	3.752	rating_feeling	853	556	Pursuit	prison	Audio	n/a
 100.779	2.786	feeling_mouse_trajectory	853	556	Pursuit	prison	Audio	n/a
@@ -43,7 +43,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 230.09	3.987	rating_feeling	743	471	Ambition	hospital	Audio	n/a
 230.606	3.471	feeling_mouse_trajectory	743	471	Ambition	hospital	Audio	n/a
 234.117	0.019	rating_expectation	960	707	Ambition	hospital	Audio	n/a
-234.184	-0.048	expectation_mouse_trajectory	960	707	Ambition	hospital	Audio	n/a
+234.184	n/a	expectation_mouse_trajectory	960	707	Ambition	hospital	Audio	n/a
 243.188	15.313	narrative_presentation	n/a	n/a	Necessity-of-sacrificing-loved-ones	town	Audio	task-narratives/Narrative8Situation1.mp3
 258.501	2.751	rating_feeling	854	558	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
 259.034	2.218	feeling_mouse_trajectory	854	558	Necessity-of-sacrificing-loved-ones	town	Audio	n/a
@@ -63,7 +63,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 336.328	3.985	rating_feeling	706	484	Obtaining	city	Audio	n/a
 337.078	3.235	feeling_mouse_trajectory	706	484	Obtaining	city	Audio	n/a
 340.355	0.017	rating_expectation	960	707	Obtaining	city	Audio	n/a
-340.421	-0.05	expectation_mouse_trajectory	960	707	Obtaining	city	Audio	n/a
+340.421	n/a	expectation_mouse_trajectory	960	707	Obtaining	city	Audio	n/a
 346.409	6.618	narrative_presentation	n/a	n/a	Supplication	city	Audio	task-narratives/Narrative8Situation5.mp3
 353.028	2.891	rating_feeling	764	537	Supplication	city	Audio	n/a
 354.044	1.875	feeling_mouse_trajectory	764	537	Supplication	city	Audio	n/a
@@ -88,4 +88,4 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 434.542	3.985	rating_feeling	689	484	Slaying-of-kin-unrecognized	beach	Audio	n/a
 435.026	3.502	feeling_mouse_trajectory	689	484	Slaying-of-kin-unrecognized	beach	Audio	n/a
 438.575	0.026	rating_expectation	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
-438.642	-0.04	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a
+438.642	n/a	expectation_mouse_trajectory	960	707	Slaying-of-kin-unrecognized	beach	Audio	n/a

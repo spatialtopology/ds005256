@@ -8,7 +8,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 76.294	3.976	rating_feeling	775	568	Adultery	prison	Audio	n/a
 77.061	3.209	feeling_mouse_trajectory	775	568	Adultery	prison	Audio	n/a
 80.327	0.017	rating_expectation	960	707	Adultery	prison	Audio	n/a
-80.394	-0.05	expectation_mouse_trajectory	960	707	Adultery	prison	Audio	n/a
+80.394	n/a	expectation_mouse_trajectory	960	707	Adultery	prison	Audio	n/a
 92.411	7.441	narrative_presentation	n/a	n/a	Pursuit	prison	Audio	task-narratives/Narrative7Situation3.mp3
 99.852	2.484	rating_feeling	765	524	Pursuit	prison	Audio	n/a
 100.318	2.018	feeling_mouse_trajectory	765	524	Pursuit	prison	Audio	n/a
@@ -18,7 +18,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 122.458	3.117	rating_feeling	951	483	Conflict-with-a-god	park	Audio	n/a
 123.841	1.733	feeling_mouse_trajectory	951	483	Conflict-with-a-god	park	Audio	n/a
 126.486	0.041	rating_expectation	960	707	Conflict-with-a-god	park	Audio	n/a
-126.753	-0.226	expectation_mouse_trajectory	960	707	Conflict-with-a-god	park	Audio	n/a
+126.753	n/a	expectation_mouse_trajectory	960	707	Conflict-with-a-god	park	Audio	n/a
 135.567	7.987	narrative_presentation	n/a	n/a	Recovery-of-a-lost-one	park	Audio	task-narratives/Narrative7Situation5.mp3
 143.554	1.667	rating_feeling	786	598	Recovery-of-a-lost-one	park	Audio	n/a
 144.004	1.217	feeling_mouse_trajectory	786	598	Recovery-of-a-lost-one	park	Audio	n/a

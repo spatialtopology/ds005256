@@ -28,7 +28,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 174.8	3.383	rating_feeling	704	485	Ambition	town	Text	n/a
 177.967	0.217	feeling_mouse_trajectory	704	485	Ambition	town	Text	n/a
 178.832	0.17	rating_expectation	960	707	Ambition	town	Text	n/a
-179.249	-0.247	expectation_mouse_trajectory	960	707	Ambition	town	Text	n/a
+179.249	n/a	expectation_mouse_trajectory	960	707	Ambition	town	Text	n/a
 183.897	19.092	narrative_presentation	n/a	n/a	Mistaken-jealousy	hospital	Text	task-narratives/Narrative2Situation7.txt
 202.989	1.977	rating_feeling	1154	572	Mistaken-jealousy	hospital	Text	n/a
 204.155	0.811	feeling_mouse_trajectory	1154	572	Mistaken-jealousy	hospital	Text	n/a
@@ -78,7 +78,7 @@ onset	duration	trial_type	response_x	response_y	situation	context	modality	stim_
 453.568	3.968	rating_feeling	1133	599	Fatal-imprudence	prison	Text	n/a
 455.152	2.385	feeling_mouse_trajectory	1133	599	Fatal-imprudence	prison	Text	n/a
 457.584	0.017	rating_expectation	960	707	Fatal-imprudence	prison	Text	n/a
-457.65	-0.05	expectation_mouse_trajectory	960	707	Fatal-imprudence	prison	Text	n/a
+457.65	n/a	expectation_mouse_trajectory	960	707	Fatal-imprudence	prison	Text	n/a
 462.651	12.39	narrative_presentation	n/a	n/a	Discovery-of-dishonour-of-loved-one	prison	Text	task-narratives/Narrative1Situation8.txt
 475.041	3.026	rating_feeling	814	592	Discovery-of-dishonour-of-loved-one	prison	Text	n/a
 476.991	1.076	feeling_mouse_trajectory	814	592	Discovery-of-dishonour-of-loved-one	prison	Text	n/a
